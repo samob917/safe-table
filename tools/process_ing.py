@@ -1,5 +1,6 @@
+import os as _os; ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))).replace(_os.sep, "/") + "/"
 import json, re, os
-D = "/Users/samob917/safe-table/tools/"
+D = ROOT+"tools/"
 raw = json.load(open(D + "ingredients_raw.json"))
 if os.path.exists(D + "ingredients_extra.json"):
     for k, v in json.load(open(D + "ingredients_extra.json")).items():
@@ -229,7 +230,7 @@ for rid, lines in raw.items():
         items.append({"r": c, "q": q, "q2": q2, "u": unit, "n": disp, "k": k, "a": aisle(key or k), "s": k in STAPLES, "w": warn, "b": buy})
     out[rid] = items
 
-open("/Users/samob917/safe-table/data/ingredients.js", "w").write("window.INGREDIENTS = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
+open(ROOT+"data/ingredients.js", "w").write("window.INGREDIENTS = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
 print("recipes", len(out), "lines", sum(len(v) for v in out.values()))
 import collections
 print(collections.Counter(i["a"] for v in out.values() for i in v))

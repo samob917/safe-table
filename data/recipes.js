@@ -19231,5 +19231,2836 @@ window.RECIPES = [
   ],
   "img": "https://elavegan.com/wp-content/uploads/2022/08/top-shot-of-Yum-Woon-Sen-glass-noodle-salad.jpg",
   "print": "https://elavegan.com/wprm_print/glass-noodle-salad-yum-woon-sen"
+ },
+ {
+  "id": "ground-turkey-sweet-potato-skillet",
+  "title": "Ground Turkey Sweet Potato Skillet",
+  "url": "https://eatthegains.com/ground-turkey-sweet-potato-skillet/",
+  "site": "Eat the Gains",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "40 min",
+  "serves": "4",
+  "description": "Ground turkey, diced sweet potatoes, onion, bell peppers and kale cooked together in one pan with chili powder, cumin and paprika. Top with avocado and salsa.",
+  "swaps": "Skip the pepper jack cheese.",
+  "watch": "Check salsa labels if using as a topping.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "meal-prep",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://eatthegains.com/wp-content/uploads/2022/02/Ground-Turkey-Sweet-Potato-Skillet-7.jpg",
+  "print": "https://eatthegains.com/wprm_print/ground-turkey-sweet-potato-skillet"
+ },
+ {
+  "id": "weeknight-korean-ground-beef-bowls",
+  "title": "Weeknight Korean Ground Beef Bowls",
+  "url": "https://realsimplegood.com/korean-beef-bowl/",
+  "site": "Real Simple Good",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "20 min",
+  "serves": "6",
+  "description": "Ground beef browned until crispy with ginger, shallot, sesame oil, coconut aminos and fish sauce, spooned over rice with green onions and avocado.",
+  "swaps": "Skip the optional spicy mayo (contains egg).",
+  "watch": "If using soy sauce instead of coconut aminos, use gluten-free tamari. Check fish sauce labels (should be just fish, salt, sugar).",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "quick",
+   "kid-friendly",
+   "budget",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Korean",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://realsimplegood.com/wp-content/uploads/Healthy-20-minute-korean-beef-bowl-5.jpg",
+  "print": "https://realsimplegood.com/wprm_print/weeknight-korean-ground-beef-bowls-with-crispy-caramelized-bits"
+ },
+ {
+  "id": "turkey-taco-skillet-with-rice-and-beans",
+  "title": "Turkey Taco Skillet with Rice and Beans",
+  "url": "https://realsimplegood.com/turkey-taco-skillet/",
+  "site": "Real Simple Good",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "45 min",
+  "serves": "6",
+  "description": "A one-pan taco dinner of ground turkey, onion, bell pepper, black beans, fire-roasted tomatoes, green chiles and frozen corn simmered with rice in broth and homemade taco spices.",
+  "swaps": "Skip the shredded cheese (and sour cream topping).",
+  "watch": "Broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "frozen-veg",
+   "kid-friendly",
+   "budget",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://realsimplegood.com/wp-content/uploads/Cheesy-Turkey-Taco-Skillet-with-Rice-Beans-One-Pan-13.jpg",
+  "print": "https://realsimplegood.com/wprm_print/cheesy-turkey-taco-skillet-with-rice-beans-one-pan"
+ },
+ {
+  "id": "golden-ground-turkey-and-rice-skillet",
+  "title": "Golden Ground Turkey and Rice Skillet",
+  "url": "https://dishingouthealth.com/ground-turkey-and-rice-skillet/",
+  "site": "Dishing Out Health",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "55 min",
+  "serves": "4",
+  "description": "Ground turkey and long-grain rice simmered in broth with onion, garlic, tomato paste, turmeric and paprika, served with a crunchy cucumber, tomato and sumac salad.",
+  "swaps": "Skip the lemony yogurt sauce.",
+  "watch": "Broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Middle Eastern",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://dishingouthealth.com/wp-content/uploads/2026/03/GoldenGroundTurkeyandRice_Square.jpg",
+  "print": "https://dishingouthealth.com/wprm_print/42577/"
+ },
+ {
+  "id": "healthy-chicken-and-broccoli-stir-fry",
+  "title": "Healthy Chicken and Broccoli Stir Fry",
+  "url": "https://thecleaneatingcouple.com/chicken-and-broccoli-stir-fry/",
+  "site": "The Clean Eating Couple",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "30 min",
+  "serves": "4",
+  "description": "Bite-size chicken breast and broccoli florets stir-fried in a quick honey, coconut aminos, sesame, ginger and lime sauce, served over rice.",
+  "swaps": "",
+  "watch": "Chicken stock may contain wheat or dairy; check the label. If subbing soy sauce for coconut aminos, use gluten-free tamari.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "quick",
+   "one-pan",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Chinese",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://thecleaneatingcouple.com/wp-content/uploads/2021/04/chicken-and-broccoli-stir-fry-1.jpg",
+  "print": "https://thecleaneatingcouple.com/wprm_print/broccoli-chicken-stir-fry"
+ },
+ {
+  "id": "chicken-fried-rice",
+  "title": "Chicken Fried Rice",
+  "url": "https://cupcakesandkalechips.com/chicken-fried-rice/",
+  "site": "Cupcakes & Kale Chips",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "35 min",
+  "serves": "4",
+  "description": "Brown rice stir-fried with shredded or rotisserie chicken, carrots, celery, water chestnuts and frozen peas in a savory sesame soy sauce. A great way to use leftover rice and chicken.",
+  "swaps": "Omit the eggs (the recipe notes they can be left out for egg allergy).",
+  "watch": "Use the gluten-free tamari or coconut aminos option, and use dry sherry rather than Shaoxing rice wine (often contains wheat). Chicken broth and rotisserie chicken can contain wheat or dairy; check labels.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "quick",
+   "frozen-veg",
+   "kid-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Chinese",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://cupcakesandkalechips.com/wp-content/uploads/2021/07/Gluten-Free-Chicken-Fried-Rice-Recipe-22.jpg",
+  "print": "https://cupcakesandkalechips.com/wprm_print/chicken-fried-rice"
+ },
+ {
+  "id": "sheet-pan-chicken-thighs-with-squash-and-green-beans",
+  "title": "Sheet Pan Chicken Thighs with Squash and Green Beans",
+  "url": "https://wellfedbaker.com/sheet-pan-chicken-thighs/",
+  "site": "Well Fed Baker",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "1 hr 15 min",
+  "serves": "4",
+  "description": "Bone-in chicken thighs glazed with maple, cider vinegar and spices roast on one pan with butternut squash, shallots, garlic and frozen green beans added partway through.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "frozen-veg",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://wellfedbaker.com/wp-content/uploads/2025/05/sheet-pan-chicken-thighs-17.jpg",
+  "print": "https://wellfedbaker.com/wprm_print/sheet-pan-chicken-thighs-with-roasted-veggies"
+ },
+ {
+  "id": "30-minute-salsa-chicken-sheet-pan-dinner",
+  "title": "30-Minute Salsa Chicken Sheet Pan Dinner",
+  "url": "https://allergyawesomeness.com/allergy-friendly-30-minute-salsa-chicken-sheet-pan-dinner/",
+  "site": "Allergy Awesomeness",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "30 min",
+  "serves": "4-6",
+  "description": "Thin chicken breasts, colorful bell peppers, red onion and mushrooms roasted on one pan with homemade taco seasoning and topped with salsa. Serve over brown rice with guacamole and lime.",
+  "swaps": "",
+  "watch": "Check salsa labels. Use dairy-free cheese only if it is also nut-free.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "quick",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://allergyawesomeness.com/wp-content/uploads/2017/10/salsa.sheet_.pan_.dished.overhead.5x7.jpg",
+  "print": ""
+ },
+ {
+  "id": "instant-pot-chicken-burrito-bowls",
+  "title": "Instant Pot Chicken Burrito Bowls",
+  "url": "https://realfoodwholelife.com/recipes/instant-pot-chicken-burrito-bowls/",
+  "site": "Real Food Whole Life",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "45 min",
+  "serves": "4",
+  "description": "Chicken breast, rice, black beans, corn and fire-roasted tomatoes cook together in one pot with cumin, chili powder and lime. Top with salsa, guacamole and cilantro.",
+  "swaps": "",
+  "watch": "Skip the optional cheese and sour cream toppings. Chicken broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "instant-pot",
+   "one-pan",
+   "frozen-veg",
+   "kid-friendly",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://realfoodwholelife.com/wp-content/uploads/2022/05/Instant-Pot-Chicken-Burrito-Bowl-09.jpg",
+  "print": "https://realfoodwholelife.com/wprm_print/instant-pot-chicken-burrito-bowl-one-pot"
+ },
+ {
+  "id": "deconstructed-cabbage-rolls",
+  "title": "Deconstructed Cabbage Rolls",
+  "url": "https://thecleaneatingcouple.com/unstuffed-cabbage-rolls/",
+  "site": "The Clean Eating Couple",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "45 min",
+  "serves": "4",
+  "description": "All the flavor of cabbage rolls without the rolling: ground beef, onion, garlic, chopped green cabbage and jasmine rice simmered in tomato sauce and beef broth with Italian herbs.",
+  "swaps": "Skip the shredded mozzarella.",
+  "watch": "Beef broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "budget",
+   "meal-prep",
+   "freezer-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://thecleaneatingcouple.com/wp-content/uploads/2022/11/unstuffed-cabbage-rolls-1.jpg",
+  "print": "https://thecleaneatingcouple.com/wprm_print/deconstructed-cabbage-rolls"
+ },
+ {
+  "id": "sloppy-joes-baked-sweet-potatoes",
+  "title": "Sloppy Joes Baked Sweet Potatoes",
+  "url": "https://www.skinnytaste.com/sloppy-joe-baked-sweet-potatoes/",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "55 min",
+  "serves": "4",
+  "description": "Baked sweet potatoes split open and piled with a quick sloppy joe filling of lean ground beef, carrot, onion, mushrooms and bell pepper in a tangy tomato sauce.",
+  "swaps": "",
+  "watch": "Worcestershire sauce: US Lea & Perrins is gluten-free, but many brands (and UK versions) use malt vinegar; check the label. Check seasoned salt blends for wheat or dairy.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "kid-friendly",
+   "budget",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2017/01/Sloppy-Joe-Sweet-Potatoes-1-2.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/sloppy-joes-baked-sweet-potatoes"
+ },
+ {
+  "id": "sheet-pan-chicken-drumsticks-with-zucchini-and-corn",
+  "title": "Sheet Pan Chicken Drumsticks with Zucchini and Corn",
+  "url": "https://www.skinnytaste.com/sheet-pan-chicken-drumsticks-with-zucchini-and-corn",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "52 min",
+  "serves": "4",
+  "description": "Lemon-Dijon chicken drumsticks roasted on one pan with zucchini, corn, red bell pepper and garlic, finished with fresh dill and a squeeze of lemon.",
+  "swaps": "Skip the crumbled feta.",
+  "watch": "",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "kid-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mediterranean",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2025/08/Sheet-Pan-Chicken-with-Zucchini-Corn-Feta-10.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/sheet-pan-chicken-drumsticks-with-zucchini-and-corn"
+ },
+ {
+  "id": "mexican-beef-and-rice-skillet",
+  "title": "Mexican Beef and Rice Skillet",
+  "url": "https://natashaskitchen.com/mexican-beef-and-rice-skillet",
+  "site": "Natasha's Kitchen",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "30 min",
+  "serves": "6",
+  "description": "A one-pan taco rice dinner: ground beef, onion, Rotel tomatoes, black beans, corn and jasmine rice simmered in chicken stock with taco seasoning. Top with avocado, salsa and cilantro.",
+  "swaps": "Skip the shredded Mexican cheese (and sour cream topping).",
+  "watch": "Taco seasoning packets and chicken stock can contain wheat or dairy; check labels or use a homemade seasoning blend.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "quick",
+   "frozen-veg",
+   "kid-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://natashaskitchen.com/wp-content/uploads/2025/01/Mexican-Beef-Rice-Skillet-10.jpg",
+  "print": "https://natashaskitchen.com/wprm_print/mexican-beef-and-rice-skillet-recipe"
+ },
+ {
+  "id": "slow-cooker-salsa-chicken-with-black-beans-and-corn",
+  "title": "Slow Cooker Salsa Chicken with Black Beans and Corn",
+  "url": "https://www.skinnytaste.com/slow-cooker-salsa-chicken-with-black-beans-and-corn",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "6 hr (5 min prep)",
+  "serves": "4",
+  "description": "Chicken breasts, black beans and frozen corn slow-cooked in chunky salsa with cumin and garlic, then shredded. Spoon over brown rice with avocado and cilantro.",
+  "swaps": "Skip the shredded cheddar topping.",
+  "watch": "Check salsa and adobo seasoning labels.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "slow-cooker",
+   "frozen-veg",
+   "kid-friendly",
+   "budget",
+   "meal-prep",
+   "freezer-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2017/12/Slow-Cooker-Salsa-Chicken-with-Black-Beans-and-Corn-1-4.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/slow-cooker-salsa-chicken-with-black-beans-and-corn"
+ },
+ {
+  "id": "3-bean-turkey-chili",
+  "title": "3-Bean Turkey Chili",
+  "url": "https://www.skinnytaste.com/crock-pot-3-bean-turkey-chili/",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "35 min (or slow cooker)",
+  "serves": "10",
+  "description": "A big-batch chili of lean ground turkey, onion, canned tomatoes, green chiles, chickpeas, black beans and small red beans with chili powder and cumin. Made on the stove, Instant Pot or slow cooker.",
+  "swaps": "",
+  "watch": "Skip the optional cheddar and sour cream toppings; top with avocado, red onion and cilantro instead.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "slow-cooker",
+   "instant-pot",
+   "budget",
+   "meal-prep",
+   "freezer-friendly",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2009/01/Slow-Cooker-3-Bean-Turkey-Chili.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/slow-cooker-3-bean-turkey-chili"
+ },
+ {
+  "id": "santa-fe-turkey-stuffed-peppers",
+  "title": "Santa Fe Turkey Stuffed Peppers",
+  "url": "https://www.skinnytaste.com/santa-fe-turkey-stuffed-peppers/",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "1 hr 10 min",
+  "serves": "3",
+  "description": "Red bell pepper halves filled with ground turkey, black beans, frozen corn, tomato, onion, garlic and cumin, baked until tender and topped with cilantro and scallions.",
+  "swaps": "Skip the Monterey Jack cheese (and sour cream topping).",
+  "watch": "Chicken broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "frozen-veg",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2012/09/Santa-Fe-Turkey-Stuffed-Peppers.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/santa-fe-turkey-stuffed-peppers"
+ },
+ {
+  "id": "baked-chicken-and-rice",
+  "title": "Baked Chicken and Rice",
+  "url": "https://www.wellplated.com/baked-chicken-and-rice/",
+  "site": "Well Plated",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "1 hr 50 min (mostly hands-off)",
+  "serves": "6",
+  "description": "Bone-in chicken thighs seasoned with paprika, oregano and garlic bake right on top of brown rice, onion and broth in one dish, with a bag of frozen peas and carrots stirred in at the end.",
+  "swaps": "Use olive oil instead of the butter.",
+  "watch": "Chicken broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "frozen-veg",
+   "kid-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.wellplated.com/wp-content/uploads/2024/05/Best-Baked-Chicken-and-Rice-Recipe.jpg",
+  "print": "https://www.wellplated.com/wprm_print/baked-chicken-and-rice"
+ },
+ {
+  "id": "beef-and-broccoli",
+  "title": "Beef and Broccoli",
+  "url": "https://www.skinnytaste.com/broccoli-beef/",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "30 min",
+  "serves": "4",
+  "description": "Thin strips of flank steak and onion seared in sesame oil, then tossed with broccoli in a simple garlic, ginger and brown sugar sauce. Serve over rice with scallions and sesame seeds.",
+  "swaps": "Use gluten-free tamari instead of soy sauce (the recipe lists it as an option).",
+  "watch": "",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "quick",
+   "one-pan",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Chinese",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2020/05/Beef-Broccoli-1-5.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/beef-and-broccoli-recipe"
+ },
+ {
+  "id": "sheet-pan-chicken-with-rainbow-vegetables",
+  "title": "Sheet Pan Chicken with Rainbow Vegetables",
+  "url": "https://www.wellplated.com/sheet-pan-chicken-rainbow-vegetables/",
+  "site": "Well Plated",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "45 min",
+  "serves": "4",
+  "description": "Bite-size chicken breast roasted on one pan with sweet potato, broccoli, red bell pepper, zucchini and yellow squash, seasoned with lemon, Italian seasoning and garlic.",
+  "swaps": "Skip the Parmesan cheese.",
+  "watch": "",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "kid-friendly",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Italian",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.wellplated.com/wp-content/uploads/2019/04/Sheet-Pan-Chicken-with-Vegetables.jpg",
+  "print": "https://www.wellplated.com/wprm_print/sheet-pan-chicken-and-rainbow-vegetables"
+ },
+ {
+  "id": "sheet-pan-chicken-and-veggies",
+  "title": "Sheet Pan Chicken and Veggies",
+  "url": "https://www.spendwithpennies.com/sheet-pan-chicken-and-veggies/",
+  "site": "Spend With Pennies",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "1 hr",
+  "serves": "6",
+  "description": "Bone-in chicken thighs roasted with potatoes, sweet potato or acorn squash, red onion and Brussels sprouts, all tossed in a garlic, balsamic and honey seasoning.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "kid-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.spendwithpennies.com/wp-content/uploads/2022/04/Sheet-Pan-Chicken-and-Veggies-SpendWithPennies-4.jpg",
+  "print": "https://www.spendwithpennies.com/wprm_print/chicken-and-vegetables"
+ },
+ {
+  "id": "baked-chicken-thighs-with-brussels-sprouts-and-sweet-potato",
+  "title": "Baked Chicken Thighs with Brussels Sprouts and Sweet Potato",
+  "url": "https://www.skinnytaste.com/baked-chicken-thighs-with-brussels-sprouts-and-sweet-potato/",
+  "site": "Skinnytaste",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "1 hr 10 min",
+  "serves": "4",
+  "description": "Crispy-skinned bone-in chicken thighs seasoned with garlic and rosemary bake on one pan over cubed sweet potatoes and halved Brussels sprouts. Just eight pantry ingredients.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.skinnytaste.com/wp-content/uploads/2019/11/Chicken-Thighs-with-Brussels-and-Sweet-Potato-1-4.jpg",
+  "print": "https://www.skinnytaste.com/wprm_print/baked-chicken-thighs-with-brussels-sprouts-and-sweet-potato"
+ },
+ {
+  "id": "dairy-free-chicken-tortilla-soup",
+  "title": "Dairy-Free Chicken Tortilla Soup",
+  "url": "https://lifemadesimplebakes.com/chicken-tortilla-soup/",
+  "site": "Life Made Simple",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "45 min",
+  "serves": "6",
+  "description": "A hearty, brothy soup of shredded chicken, white and black beans, frozen corn and tomatoes with green chiles, warmed with chili powder and cumin and brightened with lime.",
+  "swaps": "",
+  "watch": "Chicken broth may contain wheat or dairy; check the label. Use plain corn tortilla strips and check they are wheat-free.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "frozen-veg",
+   "meal-prep",
+   "freezer-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://lifemadesimplebakes.com/wp-content/uploads/2017/01/Chicken-tortilla-Soup-square-1200.jpg",
+  "print": "https://lifemadesimplebakes.com/wprm_print/dairy-free-and-gluten-free-chicken-tortilla-soup-recipe"
+ },
+ {
+  "id": "one-pot-chicken-and-rice",
+  "title": "One Pot Chicken and Rice",
+  "url": "https://www.livinglou.com/one-pot-chicken-and-rice/",
+  "site": "Living Lou",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "45 min",
+  "serves": "4",
+  "description": "Paprika and cumin-rubbed chicken thighs seared, then simmered on the stovetop with onion, carrots, garlic, rice and broth, with frozen peas stirred in at the end.",
+  "swaps": "",
+  "watch": "Chicken broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "frozen-veg",
+   "kid-friendly",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.livinglou.com/wp-content/uploads/2023/02/one-pot-chicken-and-rice-1.jpeg?ver=1676737994",
+  "print": "https://www.livinglou.com/wprm_print/one-pot-chicken-and-rice"
+ },
+ {
+  "id": "chicken-shawarma-sheet-pan-dinner",
+  "title": "Chicken Shawarma Sheet Pan Dinner",
+  "url": "https://realfoodwholelife.com/recipes/chicken-shawarma/",
+  "site": "Real Food Whole Life",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "40 min",
+  "serves": "6",
+  "description": "Chicken thighs, chickpeas, red onion, carrots and cauliflower tossed in a warm cumin, paprika, coriander and cinnamon spice mix and roasted on one pan. Serve over rice with tomatoes and lettuce.",
+  "swaps": "Skip the Greek yogurt sauce (drizzle with lemon and olive oil instead).",
+  "watch": "Serve over rice rather than pita (or use a certified gluten-free flatbread).",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Middle Eastern",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://realfoodwholelife.com/wp-content/uploads/2026/01/SheetPanChickenShawarma-23-1-rotated.jpg",
+  "print": "https://realfoodwholelife.com/wprm_print/chicken-shawarma-sheet-pan-dinner"
+ },
+ {
+  "id": "30-minute-ground-turkey-stir-fry",
+  "title": "30-Minute Ground Turkey Stir Fry",
+  "url": "https://eatthegains.com/ground-turkey-stir-fry",
+  "site": "Eat the Gains",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "30 min",
+  "serves": "3",
+  "description": "Ground turkey browned with garlic and ginger, then tossed with onion, carrots, green beans and bell pepper in a tangy coconut aminos, lime and honey sauce. Serve over rice.",
+  "swaps": "",
+  "watch": "Check fish sauce labels (should be just fish, salt, sugar). If subbing soy sauce for coconut aminos, use gluten-free tamari.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "quick",
+   "one-pan",
+   "budget"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Thai",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://eatthegains.com/wp-content/uploads/2023/06/Ground-Turkey-Stir-Fry-6.jpg",
+  "print": "https://eatthegains.com/wprm_print/ground-turkey-stir-fry"
+ },
+ {
+  "id": "quick-ground-beef-and-potatoes",
+  "title": "Quick Ground Beef and Potatoes",
+  "url": "https://realfoodwholelife.com/recipes/ground-beef-potatoes/",
+  "site": "Real Food Whole Life",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+  "time": "35 min",
+  "serves": "6",
+  "description": "Lean ground beef, onion, garlic and diced Yukon gold potatoes cooked in one skillet with smoked paprika and a tangy ketchup, mustard and Worcestershire sauce. Top with green onions and pickles.",
+  "swaps": "Skip the cheddar cheese (and sour cream topping).",
+  "watch": "Worcestershire sauce: US Lea & Perrins is gluten-free, but many brands use malt vinegar; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "kid-friendly",
+   "budget",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://realfoodwholelife.com/wp-content/uploads/2025/02/GroundBeefPotatoSkillet-21.jpg",
+  "print": "https://realfoodwholelife.com/wprm_print/quick-ground-beef-potatoes-one-pan-dinner"
+ },
+ {
+  "id": "sheet-pan-sausage-and-veggies",
+  "title": "Sheet Pan Sausage and Veggies",
+  "url": "https://www.sustainablecooks.com/sheet-pan-dinner",
+  "site": "Sustainable Cooks",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+  "time": "40 min",
+  "serves": "10",
+  "description": "Fully cooked chicken sausage roasted on sheet pans with fingerling potatoes, carrots, onion, garlic, beets and frozen broccoli, cauliflower and asparagus, all tossed in olive oil and Everything But the Bagel seasoning.",
+  "swaps": "",
+  "watch": "Chicken sausage can contain cheese, breadcrumbs or wheat fillers; choose one labeled gluten-free and dairy-free. Check the seasoning blend label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "sheet-pan",
+   "frozen-veg",
+   "meal-prep",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.sustainablecooks.com/wp-content/uploads/2017/11/sheet-pan-sausage-veggies-FB.jpg",
+  "print": "https://www.sustainablecooks.com/wprm_print/sheet-pan-sausage-and-veggies"
+ },
+ {
+  "id": "one-pan-greek-chicken-and-lemon-rice",
+  "title": "One Pan Greek Chicken and Lemon Rice",
+  "url": "https://kalejunkie.com/one-pan-greek-chicken-and-lemon-rice/",
+  "site": "Kalejunkie",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "50 min",
+  "serves": "4",
+  "description": "Skin-on chicken pieces marinated in lemon, garlic, oregano and paprika, seared and then baked on top of basmati rice and onion simmered in chicken broth. Finished with fresh parsley.",
+  "swaps": "",
+  "watch": "Chicken broth may contain wheat or dairy; check the label.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "one-pan",
+   "kid-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mediterranean",
+  "role": "main",
+  "weight": "hearty",
+  "includes": [
+   "protein",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://kalejunkie.com/wp-content/uploads/2020/12/KJOnePanGreekChickenandLemonRice_Shot5_108.jpg",
+  "print": "https://kalejunkie.com/wprm_print/one-pan-greek-chicken-and-lemon-rice"
+ },
+ {
+  "id": "chicken-fajita-bowls",
+  "title": "Chicken Fajita Bowls",
+  "url": "https://www.100daysofrealfood.com/chicken-fajita-bowls/",
+  "site": "100 Days of Real Food",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "25 min",
+  "serves": "4",
+  "description": "Chicken breasts seasoned with cumin, chili, chipotle and lime, served over a quick skillet of cauliflower rice, sliced onion and red pepper, topped with avocado, salsa and cilantro.",
+  "swaps": "",
+  "watch": "Check salsa labels.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "quick",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "main",
+  "weight": "light",
+  "includes": [
+   "protein",
+   "veg"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.100daysofrealfood.com/wp-content/uploads/2024/02/2024-02-20_19-54-50_600-2024-02-21T02_35_25.818-scaled.jpeg",
+  "print": "https://www.100daysofrealfood.com/wprm_print/chicken-fajita-bowls"
+ },
+ {
+  "id": "gluten-and-dairy-free-chicken-and-rice-soup",
+  "title": "Gluten and Dairy Free Chicken and Rice Soup",
+  "url": "https://allergyawesomeness.com/gluten-and-dairy-free-chicken-and-rice-soup/",
+  "site": "Allergy Awesomeness",
+  "category": "dinner",
+  "subcategory": "Easy Weeknight: Chicken",
+  "time": "50 min",
+  "serves": "7-8",
+  "description": "A cozy, top-8-free soup of chicken breast (straight from frozen works), onion, celery, carrots and rice in a garlicky herb broth with a squeeze of lemon.",
+  "swaps": "",
+  "watch": "Chicken broth base and bouillon can contain wheat or dairy; choose one labeled gluten-free and dairy-free.",
+  "tags": [
+   "easy",
+   "weeknight",
+   "grocery-basics",
+   "budget",
+   "kid-friendly",
+   "meal-prep",
+   "freezer-friendly"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "main",
+  "weight": "medium",
+  "includes": [
+   "protein",
+   "veg",
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://allergyawesomeness.com/wp-content/uploads/2022/02/chicken-and-rice-1-scaled.jpg",
+  "print": ""
+ },
+ {
+  "id": "gluten-free-dinner-rolls-vegan-no-yeast",
+  "title": "Gluten-Free Dinner Rolls (Vegan, No Yeast)",
+  "url": "https://www.rhiansrecipes.com/dinner-rolls/",
+  "site": "Rhian's Recipes",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "30 min",
+  "serves": "8 rolls",
+  "description": "Soft, golden flaxseed rolls that need no yeast, no kneading and no rising, so they go from bowl to table in about half an hour.",
+  "swaps": "Use oat or soy milk instead of the almond milk.",
+  "watch": "Use a GF flour blend without xanthan gum (the author says gum makes them gummy). If using a store-bought GF all-purpose blend, pick one with no almond flour, egg or milk powder. Grind whole flaxseed fine yourself.",
+  "tags": [
+   "quick",
+   "kid-friendly",
+   "weeknight"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "light",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.rhiansrecipes.com/wp-content/uploads/2019/01/IMG_1165-2.jpeg",
+  "print": "https://www.rhiansrecipes.com/wprm_print/gluten-free-dinner-rolls-vegan"
+ },
+ {
+  "id": "dairy-free-garlic-parmesan-gluten-free-dinner-rolls",
+  "title": "Dairy-Free Garlic Parmesan Gluten-Free Dinner Rolls",
+  "url": "https://petiteallergytreats.com/dairy-free-garlic-parmesan-gluten-free-dinner-rolls",
+  "site": "Petite Allergy Treats",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "1 hr",
+  "serves": "12 rolls",
+  "description": "Fluffy yeasted rolls brushed with garlic oil and a sprinkle of dairy-free parmesan, from a blogger whose family avoids nuts and eggs.",
+  "swaps": "",
+  "watch": "Many vegan parmesans are cashew-based; choose a nut-free one or skip it. Use water or a nut-free plant milk. Author's own GF blend is linked; If using a store-bought GF all-purpose blend, pick one with no almond flour, egg or milk powder.",
+  "tags": [
+   "holiday",
+   "crowd",
+   "kid-friendly"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "light",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://petiteallergytreats.com/wp-content/uploads/2016/06/Garlic-Parm-Rolls-1-words.jpg",
+  "print": ""
+ },
+ {
+  "id": "gluten-free-vegan-dinner-rolls",
+  "title": "Gluten Free Vegan Dinner Rolls",
+  "url": "https://makeitdairyfree.com/gluten-free-vegan-dinner-rolls/",
+  "site": "Make It Dairy Free",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "2 hr 40 min",
+  "serves": "15 rolls",
+  "description": "Classic soft, buttery pull-apart dinner rolls made with a 1:1 GF blend and applesauce, then drenched in melted vegan butter.",
+  "swaps": "",
+  "watch": "Use a nut-free dairy-free milk (oat or soy). Check the vegan butter label. Recommended blends are Bob's 1:1 or Pillsbury GF; If using a store-bought GF all-purpose blend, pick one with no almond flour, egg or milk powder.",
+  "tags": [
+   "holiday",
+   "crowd",
+   "freezer-friendly",
+   "kid-friendly"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://makeitdairyfree.com/wp-content/uploads/2021/09/gluten-free-vegan-dinner-rolls-1.jpg",
+  "print": "https://makeitdairyfree.com/wprm_print/gluten-free-vegan-dinner-rolls"
+ },
+ {
+  "id": "gluten-free-vegan-garlic-crescent-rolls",
+  "title": "Gluten Free Vegan Garlic Crescent Rolls",
+  "url": "https://petiteallergytreats.com/gluten-free-vegan-garlic-crescent-rolls/",
+  "site": "Petite Allergy Treats",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "1 hr",
+  "serves": "30 rolls",
+  "description": "Rolled crescent rolls with a garlicky swirl, crisp outside and chewy inside, and enough to feed a holiday table.",
+  "swaps": "",
+  "watch": "'Milk of choice' must be a nut-free, dairy-free milk (oat, soy, rice). Do not add extra gum if your blend has it. If using a store-bought GF all-purpose blend, pick one with no almond flour, egg or milk powder.",
+  "tags": [
+   "holiday",
+   "crowd",
+   "make-ahead"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "light",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://petiteallergytreats.com/wp-content/uploads/2014/11/Crescentrolls11.jpg",
+  "print": ""
+ },
+ {
+  "id": "gluten-free-pull-apart-dinner-rolls-vegan-gum-free",
+  "title": "Gluten-Free Pull Apart Dinner Rolls (Vegan, Gum-Free)",
+  "url": "https://www.veganricha.com/glutenfree-pull-apart-dinner-rolls/",
+  "site": "Vegan Richa",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "3 hr 30 min",
+  "serves": "6 rolls",
+  "description": "A small batch of tender pull-apart rolls built on sorghum, oats and potato starch, with no gums and no egg replacer.",
+  "swaps": "",
+  "watch": "Oats must be certified gluten-free. Long rise time, plan ahead.",
+  "tags": [
+   "small-batch"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "light",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.veganricha.com/wp-content/uploads/2012/11/brocpasta-cake-buns-2B381.jpg",
+  "print": "https://www.veganricha.com/wprm_print/gluten-free-pull-apart-dinner-rolls"
+ },
+ {
+  "id": "gluten-free-bread-rolls-vegan-yeast-free",
+  "title": "Gluten-Free Bread Rolls (Vegan, Yeast-Free)",
+  "url": "https://www.dishbydish.net/gluten-free-bread-rolls-egg-free-dairy-free-vegan/",
+  "site": "Dish by Dish",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "35 min",
+  "serves": "6 rolls",
+  "description": "Quick oregano-topped sorghum and tapioca rolls bound with a flax egg and baked in about 20 minutes, no yeast needed.",
+  "swaps": "",
+  "watch": "Coconut oil is the fat (coconut is OK). Check baking powder is GF.",
+  "tags": [
+   "quick",
+   "weeknight"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "light",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.dishbydish.net/wp-content/uploads/Gluten-free-Bread-Rolls-Egg-free-Dairy-free7-e1468873790543-1.jpg",
+  "print": ""
+ },
+ {
+  "id": "gluten-free-bread-rolls-vegan-option-xanthan-gum-free",
+  "title": "Gluten Free Bread Rolls (Vegan Option, Xanthan Gum Free)",
+  "url": "https://georgeats.com/recipes/gluten-free-bread-rolls-vegan-option-gum-free/",
+  "site": "George Eats",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "2 hr 45 min",
+  "serves": "6 rolls",
+  "description": "Glossy, bakery-style crusty rolls made with rice, sorghum and psyllium, boiled briefly in a molasses bath before baking.",
+  "swaps": "Brush with plant milk instead of the egg wash.",
+  "watch": "Use the recipe's oil option, not butter. Sesame seed topping is optional.",
+  "tags": [
+   "make-ahead"
+  ],
+  "difficulty": "involved",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://georgeats.com/wp-content/uploads/2022/08/Bread-roll-3.jpg",
+  "print": "https://georgeats.com/wprm_print/gluten-free-bread-rolls"
+ },
+ {
+  "id": "gluten-free-cracked-peppercorn-sourdough-rolls",
+  "title": "Gluten-Free Cracked Peppercorn Sourdough Rolls",
+  "url": "https://moonandspoonandyum.com/gluten-free-sourdough-rolls/",
+  "site": "Moon and Spoon and Yum",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "1 hr 40 min",
+  "serves": "10 rolls",
+  "description": "Tangy psyllium-bound sourdough rolls studded with cracked peppercorns, chewy and great with soup or stew.",
+  "swaps": "Replace the 1/2 cup almond flour with cassava flour or a GF all-purpose blend (the author's suggested nut-free swap).",
+  "watch": "Needs an active gluten-free sourdough starter. Use oat milk (certified GF) or another nut-free milk.",
+  "tags": [
+   "sourdough"
+  ],
+  "difficulty": "involved",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://moonandspoonandyum.com/wp-content/uploads/2022/09/gluten-free-sourdough-peppercorn-rolls.jpg",
+  "print": "https://moonandspoonandyum.com/wprm_print/gluten-free-sourdough-rolls"
+ },
+ {
+  "id": "fluffy-gluten-free-sourdough-rolls-rosemary-and-roasted-garl",
+  "title": "Fluffy Gluten-Free Sourdough Rolls (Rosemary & Roasted Garlic)",
+  "url": "https://www.bakerita.com/gluten-free-sourdough-rolls/",
+  "site": "Bakerita",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "3 hr 50 min",
+  "serves": "6 rolls",
+  "description": "Big, fluffy sourdough rolls flavored with rosemary and sweet roasted garlic, with an open crumb and crackly crust.",
+  "swaps": "",
+  "watch": "Skip the optional egg wash. Needs an active GF sourdough starter.",
+  "tags": [
+   "sourdough",
+   "holiday"
+  ],
+  "difficulty": "involved",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://www.bakerita.com/wp-content/uploads/2021/11/Sourdough-Rolls-08.jpg",
+  "print": "https://www.bakerita.com/wprm_print/gluten-free-sourdough-rolls"
+ },
+ {
+  "id": "artisan-gluten-free-dinner-rolls",
+  "title": "Artisan Gluten-Free Dinner Rolls",
+  "url": "https://minimalistbaker.com/artisan-gluten-free-dinner-rolls/",
+  "site": "Minimalist Baker",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "2 hr",
+  "serves": "14 rolls",
+  "description": "Crusty-outside, soft-inside artisan rolls from brown rice, sorghum and psyllium, brushed with olive oil.",
+  "swaps": "",
+  "watch": "Use whole psyllium husk, not powder. Glaze with olive oil or a label-checked vegan butter.",
+  "tags": [
+   "crowd",
+   "freezer-friendly",
+   "holiday"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://minimalistbaker.com/wp-content/uploads/2022/08/LIFE-CHANGING-Gluten-Free-Rolls-Crusty-on-the-outside-tender-on-the-inside-just-10-ingredients-minimalistbaker-recipe-vegan-glutenfree-rolls-10.jpg",
+  "print": "https://minimalistbaker.com/wprm_print/artisan-gluten-free-dinner-rolls"
+ },
+ {
+  "id": "gluten-free-buns-potato-bread-rolls-vegan",
+  "title": "Gluten Free Buns (Potato Bread Rolls, Vegan)",
+  "url": "https://elavegan.com/gluten-free-buns-vegan/",
+  "site": "Elavegan",
+  "category": "breads",
+  "subcategory": "Dinner Rolls",
+  "time": "1 hr 45 min",
+  "serves": "6 rolls",
+  "description": "Soft, oil-free rolls made tender with mashed potato, good as dinner rolls or split for sliders and sandwiches.",
+  "swaps": "",
+  "watch": "Oat flour must be certified gluten-free. Use a nut-free plant milk. Some psyllium brands turn the crumb purple.",
+  "tags": [
+   "kid-friendly",
+   "freezer-friendly"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "bread",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://elavegan.com/wp-content/uploads/2019/03/soft-vegan-gluten-free-buns-recipe.jpg",
+  "print": "https://elavegan.com/wprm_print/gluten-free-buns"
+ },
+ {
+  "id": "gluten-free-blueberry-cinnamon-rolls-vegan-egg-free",
+  "title": "Gluten Free Blueberry Cinnamon Rolls (Vegan, Egg Free)",
+  "url": "https://petiteallergytreats.com/vegan-gluten-free-blueberry-cinnamon-rolls/",
+  "site": "Petite Allergy Treats",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "1 hr 30 min",
+  "serves": "10 rolls",
+  "description": "Cinnamon-sugar swirls packed with juicy blueberries and topped with a pretty purple blueberry glaze.",
+  "swaps": "",
+  "watch": "Use a nut-free dairy-free milk. Check the shortening label. If using a store-bought GF all-purpose blend, pick one with no almond flour, egg or milk powder.",
+  "tags": [
+   "breakfast",
+   "kid-friendly",
+   "weekend"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "summer"
+  ],
+  "img": "https://petiteallergytreats.com/wp-content/uploads/2016/04/Blueberry-Cinnamon-Rols-1-words.jpeg",
+  "print": ""
+ },
+ {
+  "id": "soft-and-gooey-vegan-gluten-free-cinnamon-rolls",
+  "title": "Soft & Gooey Vegan Gluten-Free Cinnamon Rolls",
+  "url": "https://delightfuladventures.com/vegan-gluten-free-cinnamon-rolls/",
+  "site": "Delightful Adventures",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "1 hr 55 min",
+  "serves": "9 rolls",
+  "description": "Classic gooey cinnamon rolls with a vanilla glaze that need only one rise, so they are on the table in under two hours.",
+  "swaps": "",
+  "watch": "Written for Bob's Red Mill 1-to-1 GF flour. Use a nut-free milk (oat or soy). Some powdered sugar is not vegan; check labels.",
+  "tags": [
+   "breakfast",
+   "kid-friendly",
+   "holiday",
+   "weekend"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://delightfuladventures.com/wp-content/uploads/2020/12/vegan-gluten-free-cinnamon-rolls-recipe-1.jpg",
+  "print": "https://delightfuladventures.com/wprm_print/soft-gooey-vegan-gluten-free-cinnamon-rolls"
+ },
+ {
+  "id": "apple-cinnamon-rolls-vegan-gluten-free",
+  "title": "Apple Cinnamon Rolls (Vegan, Gluten-Free)",
+  "url": "https://elavegan.com/apple-cinnamon-rolls-vegan-gluten-free/",
+  "site": "Elavegan",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "1 hr 30 min",
+  "serves": "9 rolls",
+  "description": "Apple pie meets cinnamon roll: a rice-flour dough rolled around spiced chopped apples and raisins.",
+  "swaps": "",
+  "watch": "Use a nut-free plant milk, not almond. Leave out the optional walnuts or pecans.",
+  "tags": [
+   "breakfast",
+   "weekend",
+   "holiday"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "fall",
+   "winter"
+  ],
+  "img": "https://elavegan.com/wp-content/uploads/2022/11/9-vegan-cinnamon-rolls-with-apple-on-parchment-paper.jpg",
+  "print": "https://elavegan.com/wprm_print/apple-cinnamon-rolls"
+ },
+ {
+  "id": "gluten-free-vegan-orange-rolls-made-with-a-mix",
+  "title": "Gluten Free Vegan Orange Rolls (Made with a Mix)",
+  "url": "https://allergyawesomeness.com/gluten-free-vegan-orange-rolls/",
+  "site": "Allergy Awesomeness",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "3 hr 10 min",
+  "serves": "12 rolls",
+  "description": "Bright orange rolls with an orange-zest sugar filling and orange frosting, made top-8-free with a GF pizza crust mix.",
+  "swaps": "",
+  "watch": "Uses Bob's Red Mill GF Pizza Crust Mix; BRM's GF facility also handles tree nuts. Aquafaba (chickpea) replaces egg. Check vegan butter label.",
+  "tags": [
+   "breakfast",
+   "holiday",
+   "crowd",
+   "make-ahead"
+  ],
+  "difficulty": "involved",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "winter",
+   "spring"
+  ],
+  "img": "https://allergyawesomeness.com/wp-content/uploads/2020/12/orange.rolls_.bite_.jpg",
+  "print": ""
+ },
+ {
+  "id": "vegan-gluten-free-sticky-buns",
+  "title": "Vegan Gluten Free Sticky Buns",
+  "url": "https://www.bobsredmill.com/recipes/how-to-make/vegan-gluten-free-sticky-buns",
+  "site": "Bob's Red Mill",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "3 hr 10 min",
+  "serves": "8 rolls",
+  "description": "Cinnamon buns baked over a brown sugar and maple caramel, then flipped out so the sticky glaze runs down the sides.",
+  "swaps": "Leave the pecans out of the sticky glaze.",
+  "watch": "Use the GF egg replacer option, not eggs. Check vegan butter label. If using a store-bought GF all-purpose blend, pick one with no almond flour, egg or milk powder.",
+  "tags": [
+   "breakfast",
+   "holiday",
+   "weekend",
+   "crowd"
+  ],
+  "difficulty": "involved",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "hearty",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://bobs-redmill.transforms.svdcdn.com/production/recipes/Vegan-Gluten-Free-Sticky-Buns-3-scaled.jpg?w=1200&h=630&q=82&auto=format&fit=min&dm=1730400249&s=ce405f64561789bd4c4dc7c2d501c2d9",
+  "print": ""
+ },
+ {
+  "id": "gluten-free-vegan-pumpkin-cinnamon-rolls",
+  "title": "Gluten Free Vegan Pumpkin Cinnamon Rolls",
+  "url": "https://makeitdairyfree.com/gluten-free-vegan-pumpkin-cinnamon-rolls/",
+  "site": "Make It Dairy Free",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "1 hr 10 min",
+  "serves": "9 rolls",
+  "description": "Pumpkin-spiced dough swirled with a warm spiced brown sugar filling, ready in just over an hour.",
+  "swaps": "",
+  "watch": "Use a nut-free dairy-free milk. Blend must not contain milk powder. For frosting choose the buttercream or a nut-free vegan cream cheese (many are cashew-based).",
+  "tags": [
+   "breakfast",
+   "holiday",
+   "kid-friendly"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "fall",
+   "winter"
+  ],
+  "img": "https://makeitdairyfree.com/wp-content/uploads/2020/11/gluten-free-vegan-pumpkin-cinnamon-rolls-2.jpg",
+  "print": "https://makeitdairyfree.com/wprm_print/gluten-free-vegan-pumpkin-cinnamon-rolls"
+ },
+ {
+  "id": "gluten-free-yeast-free-pumpkin-cinnamon-rolls",
+  "title": "Gluten-Free Yeast-Free Pumpkin Cinnamon Rolls",
+  "url": "https://www.veganricha.com/gluten-free-yeast-free-pumpkin-cinnamon-rolls/",
+  "site": "Vegan Richa",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "1 hr",
+  "serves": "4 servings",
+  "description": "No-yeast pumpkin cinnamon rolls drizzled with a spiced pumpkin caramel, a quicker route to a cozy fall breakfast.",
+  "swaps": "",
+  "watch": "Oat flour must be certified gluten-free. Use coconut milk (not almond) in the pumpkin caramel.",
+  "tags": [
+   "breakfast",
+   "quick",
+   "weekend"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "fall"
+  ],
+  "img": "https://www.veganricha.com/wp-content/uploads/2014/11/pumpkin-rolls-gf-4887_1.jpg",
+  "print": "https://www.veganricha.com/wprm_print/gluten-free-yeast-free-pumpkin-cinnamon-rolls"
+ },
+ {
+  "id": "gluten-free-strawberry-rolls-vegan-no-yeast",
+  "title": "Gluten Free Strawberry Rolls (Vegan, No Yeast)",
+  "url": "https://sweetsensitivefree.com/gluten-free-strawberry-rolls-vegan-no-yeast/",
+  "site": "Sweet Sensitive Free",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "1 hr",
+  "serves": "9 rolls",
+  "description": "Lemony maple-sweetened rolls filled with fresh strawberries and finished with a bright strawberry sauce, no yeast needed.",
+  "swaps": "",
+  "watch": "Use rice or soy milk as written. Check baking powder is GF and margarine is dairy-free.",
+  "tags": [
+   "breakfast",
+   "kid-friendly"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "light",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "spring",
+   "summer"
+  ],
+  "img": "https://sweetsensitivefree.com/wp-content/uploads/2025/04/senza-titolo-2.jpg",
+  "print": "https://sweetsensitivefree.com/wprm_print/gluten-free-strawberry-rolls-vegan-no-yeast"
+ },
+ {
+  "id": "gluten-free-orange-cranberry-cinnamon-rolls-vegan",
+  "title": "Gluten-Free Orange Cranberry Cinnamon Rolls (Vegan)",
+  "url": "https://www.shelikesfood.com/orange-cranberry-cinnamon-rolls-gluten-free-vegan/",
+  "site": "She Likes Food",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "3 hr",
+  "serves": "16 rolls",
+  "description": "Tart fresh cranberries and cinnamon sugar rolled into soft rolls with a fresh orange glaze, perfect for the holidays.",
+  "swaps": "Use oat or soy milk instead of almond milk.",
+  "watch": "Use the recipe's non-dairy butter option. Written for Bob's Red Mill 1:1 GF Baking Flour.",
+  "tags": [
+   "breakfast",
+   "holiday",
+   "crowd",
+   "make-ahead"
+  ],
+  "difficulty": "involved",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "medium",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "fall",
+   "winter"
+  ],
+  "img": "https://www.shelikesfood.com/wp-content/uploads/2017/12/Gluten-Free-Orange-Cranberry-Cinnamon-Rolls-Vegan-1401.jpg",
+  "print": ""
+ },
+ {
+  "id": "gluten-free-vegan-cinnamon-rolls",
+  "title": "Gluten Free Vegan Cinnamon Rolls",
+  "url": "https://bromabakery.com/gluten-free-vegan-cinnamon-rolls/",
+  "site": "Broma Bakery",
+  "category": "breakfast",
+  "subcategory": "Breakfast Rolls",
+  "time": "2 hr 30 min",
+  "serves": "8 large rolls",
+  "description": "Big, pillowy cinnamon rolls in a round pan topped with a thick vegan cream cheese frosting.",
+  "swaps": "Use a nut-free vegan cream cheese in the frosting (the suggested Miyoko's is cashew-based).",
+  "watch": "Use a nut-free non-dairy milk. Written for Bob's 1:1 GF flour.",
+  "tags": [
+   "breakfast",
+   "holiday",
+   "weekend"
+  ],
+  "difficulty": "medium",
+  "cuisine": "American",
+  "role": "breakfast-bake",
+  "weight": "hearty",
+  "includes": [
+   "starch"
+  ],
+  "season": [
+   "all"
+  ],
+  "img": "https://bromabakery.com/wp-content/uploads/2020/02/Gluten-free-vegan-cinnamon-rolls-11.jpg",
+  "print": ""
+ },
+ {
+  "id": "easy-honey-garlic-sauce",
+  "title": "Easy Honey Garlic Sauce",
+  "url": "https://www.foodfaithfitness.com/honey-garlic-sauce/",
+  "site": "Food Faith Fitness",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "7 min",
+  "serves": "About 3/4 cup",
+  "description": "A sticky, sweet-savory sauce of honey, garlic, vinegar and a little cornstarch that comes together on the stove in minutes. Toss with sauteed chicken bites or drizzle over a rice bowl with steamed broccoli.",
+  "swaps": "Use gluten-free tamari instead of soy sauce.",
+  "watch": "Regular soy sauce contains wheat; check that your tamari is labeled gluten-free.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 4 days",
+   "freezer": "Not recommended",
+   "tips": "Store in a sealed container; it thickens when cold, so warm gently with a splash of water.",
+   "source": "recipe"
+  },
+  "img": "https://cdn.foodfaithfitness.com/uploads/2024/05/Honey-Garlic-Sauce-A_FFF_Honey_Garlic_Sauce_Feature_4.jpg",
+  "print": "https://www.foodfaithfitness.com/wprm_print/honey-garlic-sauce"
+ },
+ {
+  "id": "sweet-and-sour-sauce",
+  "title": "Sweet and Sour Sauce",
+  "url": "https://natashaskitchen.com/sweet-and-sour-sauce-recipe/",
+  "site": "Natasha's Kitchen",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "20 min",
+  "serves": "1 1/2 cups",
+  "description": "Takeout-style sweet and sour sauce made from ketchup, vinegar, sugar and water (or pineapple juice), thickened with cornstarch. Great with baked chicken nuggets, meatballs, or stir-fried peppers and pineapple over rice.",
+  "swaps": "Use gluten-free tamari instead of the 1 tsp soy sauce.",
+  "watch": "Soy sauce contains wheat; check that your tamari is labeled gluten-free.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "About 1 week",
+   "freezer": "3 months",
+   "tips": "The sauce thickens as it cools; thin with a little water when reheating.",
+   "source": "general"
+  },
+  "img": "https://natashaskitchen.com/wp-content/uploads/2009/12/Sweet-and-sour-sauce-for-shrimp.jpg",
+  "print": "https://natashaskitchen.com/wprm_print/sweet-and-sour-sauce-recipe"
+ },
+ {
+  "id": "general-tso-sauce",
+  "title": "General Tso Sauce",
+  "url": "https://thegardengrazer.com/general-tso-sauce",
+  "site": "The Garden Grazer",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "10 min",
+  "serves": "About 1 cup",
+  "description": "A quick sweet-tangy General Tso sauce built on tamari, maple syrup, rice vinegar and broth, thickened with cornstarch. Simmer with cubed chicken or crispy tofu and serve with rice and green beans.",
+  "swaps": "Use a certified gluten-free hoisin sauce (e.g. San-J) in place of regular hoisin.",
+  "watch": "Most hoisin sauces contain wheat; the recipe already uses tamari, but check that it is labeled gluten-free. Check vegetable broth labels for wheat or dairy.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "About 5 days",
+   "freezer": "Not recommended",
+   "tips": "Cool completely, then store in a sealed glass jar; it thickens as it sits.",
+   "source": "recipe"
+  },
+  "img": "https://www.thegardengrazer.com/wp-content/uploads/2025/01/general-tso-sauce-cover-75-2.jpg",
+  "print": "https://www.thegardengrazer.com/wprm_print/general-tso-sauce"
+ },
+ {
+  "id": "vegan-buffalo-sauce-no-butter",
+  "title": "Vegan Buffalo Sauce (No Butter)",
+  "url": "https://plantbasedjess.com/vegan-buffalo-sauce-without-butter/",
+  "site": "Plant Based Jess",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "5 min",
+  "serves": "About 1 1/2 cups",
+  "description": "A creamy, butter-free buffalo sauce made by blending hot sauce with hemp seeds, water, vinegar and garlic. Toss with baked chicken wings or roasted cauliflower, or drizzle over a buffalo chicken rice bowl.",
+  "swaps": "Use a gluten-free Worcestershire sauce (or leave out the 1 tsp).",
+  "watch": "Some Worcestershire sauces (including some vegan ones) contain wheat or malt vinegar. Frank's RedHot is dairy-free, but check any hot sauce label. Do not use the cashew option the recipe mentions.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 1 week",
+   "freezer": "Not recommended",
+   "tips": "Keep in an airtight container and stir before serving.",
+   "source": "recipe"
+  },
+  "img": "https://plantbasedjess.com/wp-content/uploads/2021/01/IMG_6972.jpg",
+  "print": "https://plantbasedjess.com/wprm_print/10487"
+ },
+ {
+  "id": "sunbutter-satay-sauce",
+  "title": "Sunbutter Satay Sauce",
+  "url": "https://www.fitmamarealfood.com/sunbutter-satay-sauce-peanut-free-peanut-sauce/",
+  "site": "Fit Mama Real Food",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "5 min",
+  "serves": "About 1 cup",
+  "description": "A peanut-free take on satay sauce whisked from sunflower seed butter, rice vinegar, coconut aminos, maple syrup and a little sriracha. Drizzle over grilled chicken skewers, rice noodles, or a veggie-packed rice bowl.",
+  "swaps": "",
+  "watch": "Choose a sunflower butter made in a peanut- and tree-nut-free facility (e.g. SunButter). Check sriracha labels.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "About 1 week",
+   "freezer": "Not recommended",
+   "tips": "It thickens in the fridge; whisk in a splash of warm water to loosen.",
+   "source": "general"
+  },
+  "img": "",
+  "print": ""
+ },
+ {
+  "id": "honey-mustard-sauce",
+  "title": "Honey Mustard Sauce",
+  "url": "https://www.americastestkitchen.com/recipes/6178-honey-mustard-sauce",
+  "site": "America's Test Kitchen",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "5 min",
+  "serves": "3/4 cup",
+  "description": "A no-mayo honey mustard made from just yellow mustard, honey, salt and pepper. Serve as a dip for baked chicken tenders or brush onto chicken thighs or roasted carrots before baking.",
+  "swaps": "",
+  "watch": "Plain yellow mustard is usually allergen-free, but check the label for malt vinegar.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 2 weeks",
+   "freezer": "Not recommended",
+   "tips": "If the honey crystallizes, warm briefly before whisking.",
+   "source": "general"
+  },
+  "img": "",
+  "print": ""
+ },
+ {
+  "id": "orange-chicken-sauce",
+  "title": "Orange Chicken Sauce",
+  "url": "https://www.foodfaithfitness.com/orange-chicken-sauce-recipe/",
+  "site": "Food Faith Fitness",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "15 min",
+  "serves": "About 1 1/4 cups",
+  "description": "A bright, takeout-style orange sauce with orange juice, ginger, garlic and rice vinegar, thickened with cornstarch. Toss with pan-seared chicken pieces and serve over rice with steamed broccoli.",
+  "swaps": "Use gluten-free tamari instead of soy sauce.",
+  "watch": "Soy sauce contains wheat; check that your tamari is labeled gluten-free.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 5 days",
+   "freezer": "Not recommended",
+   "tips": "Store in a jar or airtight container; freezing changes the texture.",
+   "source": "recipe"
+  },
+  "img": "https://cdn.foodfaithfitness.com/uploads/2024/09/Orange-Chicken-Sauce-Recipe-A_FFF_Orange-Chicken-Sauce_Featured_2.jpg",
+  "print": "https://www.foodfaithfitness.com/wprm_print/orange-chicken-sauce-recipe"
+ },
+ {
+  "id": "vegan-chipotle-sauce-with-sunflower-seeds",
+  "title": "Vegan Chipotle Sauce with Sunflower Seeds",
+  "url": "https://veryveganish.com/vegan-chipotle-sauce-with-sunflower-seeds/",
+  "site": "Very Veganish",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "5 min",
+  "serves": "3 cups",
+  "description": "A creamy, smoky chipotle sauce blended from raw sunflower seeds, chipotles in adobo, lemon and garlic, with no mayo, dairy or nuts. Spoon over tacos, burrito bowls, or roasted sweet potatoes.",
+  "swaps": "",
+  "watch": "Check the canned chipotles in adobo label (some brands add wheat flour). Buy sunflower seeds packed in a nut-free facility if needed.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "5 to 7 days",
+   "freezer": "Up to 3 months",
+   "tips": "It thickens when chilled; freeze extra in mason jars.",
+   "source": "recipe"
+  },
+  "img": "https://veryveganish.com/wp-content/uploads/2022/10/Featured-Vegan-Chipotle-Sauce-with-Sunflower-Seeds-2.jpg",
+  "print": "https://veryveganish.com/wprm_print/vegan-chipotle-sauce-with-sunflower-seeds"
+ },
+ {
+  "id": "easy-gochujang-sauce",
+  "title": "Easy Gochujang Sauce",
+  "url": "https://www.foodfaithfitness.com/gochujang-sauce-recipe/",
+  "site": "Food Faith Fitness",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "3 min",
+  "serves": "About 1/3 cup",
+  "description": "A four-ingredient sweet-spicy Korean sauce of gochujang, rice vinegar, sesame oil and honey. Drizzle over bibimbap-style rice bowls with ground beef and veggies, or toss with roasted chicken.",
+  "swaps": "Use a gluten-free gochujang paste.",
+  "watch": "Most gochujang contains wheat or barley; look for one labeled gluten-free.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 2 weeks",
+   "freezer": "Up to 3 months",
+   "tips": "Freeze in ice cube trays, then move cubes to a freezer bag.",
+   "source": "recipe"
+  },
+  "img": "https://cdn.foodfaithfitness.com/uploads/2023/06/A_Feature2_Gochujang-Sauce-FFF.jpg",
+  "print": "https://www.foodfaithfitness.com/wprm_print/gochujang-sauce-recipe-bibimbap-sauce"
+ },
+ {
+  "id": "all-purpose-lemon-herb-sauce",
+  "title": "All-Purpose Lemon Herb Sauce",
+  "url": "https://realsimplegood.com/lemon-herb-sauce/",
+  "site": "Real Simple Good",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "5 min",
+  "serves": "About 1 cup",
+  "description": "A fresh blender sauce of lemon juice, oil, parsley, basil, thyme, rosemary, shallot and garlic. Spoon over grilled chicken, fish or roasted potatoes, or use as a quick marinade.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "quick",
+   "sauce",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "3 to 4 days",
+   "freezer": "Up to 3 months",
+   "tips": "Freeze in ice cube trays for single portions; stir well before using.",
+   "source": "general"
+  },
+  "img": "https://realsimplegood.com/wp-content/uploads/Lemon-Herb-Sauce-4.jpg",
+  "print": "https://realsimplegood.com/wprm_print/lemony-herb-and-oil-sauce-for-chicken-fish-more"
+ },
+ {
+  "id": "pico-de-gallo",
+  "title": "Pico de Gallo",
+  "url": "https://downshiftology.com/recipes/pico-de-gallo/",
+  "site": "Downshiftology",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "15 min",
+  "serves": "3 cups",
+  "description": "Classic fresh salsa of Roma tomatoes, white onion, cilantro, serrano or jalapeno, lime and salt. Pile onto taco-seasoned ground beef, chicken burrito bowls, or grilled fish.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "quick",
+   "sauce"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "About 3 days",
+   "freezer": "Not recommended",
+   "tips": "It gets watery as it sits; drain off liquid before serving.",
+   "source": "recipe"
+  },
+  "img": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2024/03/Pico-De-Gallo-main-2.jpg",
+  "print": "https://downshiftology.com/wprm_print/33718/"
+ },
+ {
+  "id": "avocado-sauce",
+  "title": "Avocado Sauce",
+  "url": "https://www.loveandlemons.com/avocado-sauce/",
+  "site": "Love and Lemons",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "5 min",
+  "serves": "About 3/4 cup",
+  "description": "A creamy cilantro-lime avocado sauce blended in under five minutes. Spoon over tacos, chicken rice bowls, or grilled veggies.",
+  "swaps": "Use an egg-free vegan mayonnaise instead of regular mayo.",
+  "watch": "Regular mayonnaise contains egg; check that the vegan mayo is also free of dairy and nuts.",
+  "tags": [
+   "easy",
+   "quick",
+   "sauce"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 1 day",
+   "freezer": "Not recommended",
+   "tips": "Press plastic wrap on the surface; the top may brown but stays green underneath.",
+   "source": "recipe"
+  },
+  "img": "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2021/04/avocado-sauce-1.jpg",
+  "print": ""
+ },
+ {
+  "id": "homemade-peri-peri-sauce",
+  "title": "Homemade Peri Peri Sauce",
+  "url": "https://simply-delicious-food.com/home-made-peri-peri-sauce/",
+  "site": "Simply Delicious",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "25 min",
+  "serves": "About 3 cups",
+  "description": "A fiery, garlicky sauce of bird's eye chilies, red peppers, tomatoes, lemon and smoked paprika, cooked and blended smooth. Use as a marinade for chicken thighs or a dip for roasted potatoes.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "sauce",
+   "make-ahead",
+   "meal-prep"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 2 weeks",
+   "freezer": "Up to 3 months",
+   "tips": "Cool completely before jarring; freeze in ice cube trays for small portions.",
+   "source": "recipe"
+  },
+  "img": "https://simply-delicious-food.com/wp-content/uploads/2019/05/Image-2022-05-23-at-15.50.jpg",
+  "print": "https://simply-delicious-food.com/wprm_print/homemade-peri-peri-sauce-piri-piri-sauce"
+ },
+ {
+  "id": "ginger-scallion-sauce",
+  "title": "Ginger Scallion Sauce",
+  "url": "https://omnivorescookbook.com/ginger-scallion-sauce/",
+  "site": "Omnivore's Cookbook",
+  "category": "staples",
+  "subcategory": "Sauces & Dressings",
+  "time": "20 min",
+  "serves": "About 1 cup",
+  "description": "A Cantonese-style condiment of scallions and ginger with hot oil, salt and a pinch of sugar. Spoon over poached or roasted chicken, plain rice, or stir-fried veggies.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "sauce",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Global",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 2 weeks",
+   "freezer": "Not recommended",
+   "tips": "Store sealed once cooled; tastes freshest within the first week.",
+   "source": "recipe"
+  },
+  "img": "https://omnivorescookbook.com/wp-content/uploads/2025/01/250116_Ginger-Scallion-Sauce_3.jpg",
+  "print": "https://omnivorescookbook.com/wprm_print/ginger-scallion-sauce"
+ },
+ {
+  "id": "fajita-seasoning",
+  "title": "Fajita Seasoning",
+  "url": "https://downshiftology.com/recipes/fajita-seasoning/",
+  "site": "Downshiftology",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 2 tablespoons",
+  "description": "A simple mix of chili powder, cumin, garlic powder, paprika, oregano, salt and pepper, enough for about a pound of protein. Toss with sliced chicken, peppers and onions for sheet pan fajitas.",
+  "swaps": "",
+  "watch": "Some chili powders and garlic powders are processed with wheat or contain anti-caking agents; check labels.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in an airtight container",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Double or triple the batch and keep in a glass spice jar.",
+   "source": "recipe"
+  },
+  "img": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2020/02/Fajita-Seasoning-main.jpg",
+  "print": "https://downshiftology.com/wprm_print/39620/"
+ },
+ {
+  "id": "italian-seasoning",
+  "title": "Italian Seasoning",
+  "url": "https://downshiftology.com/recipes/italian-seasoning/",
+  "site": "Downshiftology",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 1/3 cup",
+  "description": "A salt-free blend of dried oregano, basil, thyme, rosemary, marjoram and sage. Sprinkle on chicken breasts, roasted vegetables, or ground turkey for meatballs.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Italian",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in a sealed container",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Use rubbed sage rather than ground sage; store away from heat.",
+   "source": "recipe"
+  },
+  "img": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2025/05/Italian-Seasoning-main.jpg",
+  "print": "https://downshiftology.com/wprm_print/38963/"
+ },
+ {
+  "id": "cajun-seasoning",
+  "title": "Cajun Seasoning",
+  "url": "https://downshiftology.com/recipes/cajun-seasoning/",
+  "site": "Downshiftology",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "3/4 cup",
+  "description": "A bold blend of paprika, garlic and onion powder, oregano, thyme, cayenne, salt and pepper. Rub on chicken thighs or toss with potatoes and peppers before roasting.",
+  "swaps": "",
+  "watch": "Check garlic and onion powder labels for wheat-based anti-caking agents.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Cajun",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in an airtight jar",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Start with less cayenne if cooking for kids.",
+   "source": "recipe"
+  },
+  "img": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2023/02/Cajun-Seasoning-main.jpg",
+  "print": "https://downshiftology.com/wprm_print/53593/"
+ },
+ {
+  "id": "everything-bagel-seasoning",
+  "title": "Everything Bagel Seasoning",
+  "url": "https://downshiftology.com/recipes/everything-bagel-seasoning/",
+  "site": "Downshiftology",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 1/2 cup",
+  "description": "White and black sesame seeds, poppy seeds, dried garlic, dried onion and flaky salt, with no wheat involved. Sprinkle on avocado toast made with gluten-free bread, roasted chicken, or cucumber slices.",
+  "swaps": "",
+  "watch": "Contains sesame. Check that seeds and dried onion are packed in a gluten-free, nut-free facility.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in a sealed container in a cool, dark pantry",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Shake the jar before using since the seeds settle.",
+   "source": "recipe"
+  },
+  "img": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2024/05/Everything-Bagel-Seasoning-main.jpg",
+  "print": "https://downshiftology.com/wprm_print/77198/"
+ },
+ {
+  "id": "dairy-free-ranch-seasoning-mix",
+  "title": "Dairy-Free Ranch Seasoning Mix",
+  "url": "https://www.pipercooks.com/ranch-seasoning-mix-recipe/",
+  "site": "Piper Cooks",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "2 min",
+  "serves": "About 6 tablespoons",
+  "description": "A buttermilk-free ranch mix of parsley, dill, chives, onion and garlic powder, with optional nutritional yeast. Toss with roasted potatoes or chicken tenders, or stir into vegan mayo for a dip.",
+  "swaps": "",
+  "watch": "Check garlic and onion powder labels for wheat. If making a dip, use an egg-free, dairy-free base.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in a cool, dry place",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Keep in an airtight container with a lid; dip made from it keeps about a week in the fridge.",
+   "source": "recipe"
+  },
+  "img": "https://www.pipercooks.com/wp-content/uploads/2024/04/dairy-free-ranch-seasoning-mix-9.jpg",
+  "print": "https://www.pipercooks.com/wprm_print/ranch-seasoning"
+ },
+ {
+  "id": "diy-shawarma-spice-blend",
+  "title": "DIY Shawarma Spice Blend",
+  "url": "https://minimalistbaker.com/diy-shawarma-spice-blend/",
+  "site": "Minimalist Baker",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 1/4 cup",
+  "description": "Cumin, smoked paprika, turmeric, coriander, cinnamon, ginger and a pinch of cayenne in a warm, salt-free blend. Rub on chicken thighs or chickpeas and roast for shawarma bowls with tahini.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Middle Eastern",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Several months at room temperature in a small jar",
+   "fridge": "",
+   "freezer": "Freezer friendly",
+   "tips": "Salt-free, so season your food separately.",
+   "source": "recipe"
+  },
+  "img": "https://minimalistbaker.com/wp-content/uploads/2017/08/Easy-DIY-Shawarma-Spice-Blend-Simple-ingredients-BIG-flavor-vegan-glutenfree-shawarma-recipe-2.jpg",
+  "print": "https://minimalistbaker.com/wprm_print/diy-shawarma-spice-blend"
+ },
+ {
+  "id": "homemade-jerk-seasoning",
+  "title": "Homemade Jerk Seasoning",
+  "url": "https://www.nospoonnecessary.com/homemade-jerk-seasoning-recipe/",
+  "site": "No Spoon Necessary",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 10 tablespoons",
+  "description": "A sweet-hot Jamaican-style rub of allspice, thyme, onion and garlic powder, chives, brown sugar, cayenne and nutmeg. Rub on chicken drumsticks or mix with oil as a marinade and grill.",
+  "swaps": "",
+  "watch": "Check garlic and onion powder labels for wheat.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Caribbean",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 6 months in an airtight container in a cool, dark place",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Adjust cayenne to taste; stir in a little oil for a paste.",
+   "source": "recipe"
+  },
+  "img": "https://www.nospoonnecessary.com/wp-content/uploads/2020/02/Homemade-Jerk-Seasoning-1.jpg",
+  "print": "https://www.nospoonnecessary.com/wprm_print/jerk-seasoning-recipe"
+ },
+ {
+  "id": "homemade-lemon-pepper-seasoning",
+  "title": "Homemade Lemon Pepper Seasoning",
+  "url": "https://www.spendwithpennies.com/homemade-lemon-pepper-seasoning/",
+  "site": "Spend With Pennies",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min (plus 1 day drying)",
+  "serves": "About 1/4 cup",
+  "description": "Fresh lemon zest dried with black pepper, salt, onion and garlic powder for a bright, zingy seasoning. Sprinkle on chicken wings, fish, or roasted green beans.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "",
+   "fridge": "Up to 1 year if the zest is fully dried (about 1 month if not)",
+   "freezer": "",
+   "tips": "Make sure the mix is completely dry before sealing or it can mold.",
+   "source": "recipe"
+  },
+  "img": "https://www.spendwithpennies.com/wp-content/uploads/2021/05/Homemade-Lemon-Pepper-Seasoning-SpendWithPennies-4.jpg",
+  "print": "https://www.spendwithpennies.com/wprm_print/homemade-lemon-pepper-seasoning"
+ },
+ {
+  "id": "homemade-chili-powder",
+  "title": "Homemade Chili Powder",
+  "url": "https://www.loveandlemons.com/homemade-chili-powder/",
+  "site": "Love and Lemons",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "10 min",
+  "serves": "About 1/3 cup",
+  "description": "Toasted dried guajillo or ancho chiles ground with cumin, coriander, fennel, garlic, smoked paprika and oregano. Use in chili, taco meat, or rubbed on roasted sweet potatoes.",
+  "swaps": "",
+  "watch": "Making it yourself avoids store-bought blends that may contain anti-caking agents; check garlic granule labels.",
+  "tags": [
+   "easy",
+   "pantry",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Mexican",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 12 months in an airtight container",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Use a spice grinder or blender to grind the toasted chiles fine.",
+   "source": "recipe"
+  },
+  "img": "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2021/09/chili-powder-1.jpg",
+  "print": ""
+ },
+ {
+  "id": "vegan-chicken-style-bouillon-powder",
+  "title": "Vegan Chicken-Style Bouillon Powder",
+  "url": "https://healthyslowcooking.com/vegan-chicken-bouillon-powder-recipe/",
+  "site": "Healthy Slow Cooking",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 1/2 cup",
+  "description": "Nutritional yeast blended with parsley, thyme, marjoram, onion and garlic powder, celery seed and paprika for an allergy-safe broth base. Stir into hot water for broth, or season rice, soups and gravy.",
+  "swaps": "",
+  "watch": "Replaces store-bought bouillon, which often has wheat or dairy. Check nutritional yeast and spice labels for gluten-free status. No salt included, so salt to taste.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 6 months in a sealed airtight container",
+   "fridge": "",
+   "freezer": "",
+   "tips": "In humid climates, add a food-safe desiccant pack to the jar.",
+   "source": "recipe"
+  },
+  "img": "https://healthyslowcooking.com/wp-content/uploads/2022/01/dry-vegan-bouiilon-vert-web.jpg",
+  "print": "https://healthyslowcooking.com/wprm_print/easy-vegan-chicken-bouillon-powder-recipe-gluten-free-vegetarian-broth-mix"
+ },
+ {
+  "id": "homemade-poultry-seasoning",
+  "title": "Homemade Poultry Seasoning",
+  "url": "https://www.spendwithpennies.com/homemade-poultry-seasoning/",
+  "site": "Spend With Pennies",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "3 tablespoons",
+  "description": "Classic blend of sage, thyme, rosemary, marjoram, pepper and a hint of nutmeg. Rub on roast chicken or turkey, or stir into ground turkey for patties.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 6 months in a spice jar at room temperature",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Keep away from heat and humidity.",
+   "source": "recipe"
+  },
+  "img": "https://www.spendwithpennies.com/wp-content/uploads/2026/10/cropped-Homemade-Poultry-Seasoning-SpendWithPennies.jpg",
+  "print": "https://www.spendwithpennies.com/wprm_print/poultry-seasoning"
+ },
+ {
+  "id": "homemade-montreal-steak-seasoning",
+  "title": "Homemade Montreal Steak Seasoning",
+  "url": "https://amandascookin.com/homemade-montreal-steak-seasoning/",
+  "site": "Amanda's Cookin'",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "15 min",
+  "serves": "About 15 tablespoons",
+  "description": "A coarse, peppery steak rub of garlic and onion powder, kosher salt, peppercorns, paprika, rosemary, mustard and coriander seed. Great on steak, burgers, pork chops, or roasted potatoes.",
+  "swaps": "",
+  "watch": "Check chili powder and garlic powder labels for wheat.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in a sealed jar in a cool, dark pantry",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Lightly crush the whole seeds and peppercorns for the classic coarse texture.",
+   "source": "recipe"
+  },
+  "img": "https://amandascookin.com/wp-content/uploads/2024/08/Homemade-Montreal-Steak-Seasoning-FB.jpg",
+  "print": "https://amandascookin.com/wprm_print/homemade-montreal-steak-seasoning"
+ },
+ {
+  "id": "greek-seasoning",
+  "title": "Greek Seasoning",
+  "url": "https://www.spendwithpennies.com/greek-seasoning/",
+  "site": "Spend With Pennies",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "4 tablespoons",
+  "description": "Oregano-forward blend with basil, rosemary, dill, thyme, garlic, onion, salt, pepper and optional lemon zest. Rub on chicken for souvlaki-style bowls or toss with roasted potatoes.",
+  "swaps": "",
+  "watch": "Check garlic and onion powder labels for wheat.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Greek",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 3 months in a sealed jar in a cool, dark cupboard",
+   "fridge": "",
+   "freezer": "",
+   "tips": "If using fresh lemon zest, dry it about 48 hours before sealing.",
+   "source": "recipe"
+  },
+  "img": "https://www.spendwithpennies.com/wp-content/uploads/2026/08/cropped2-Greek-Seasoning-2-SpendWithPennies-scaled.jpg",
+  "print": "https://www.spendwithpennies.com/wprm_print/greek-seasoning"
+ },
+ {
+  "id": "burger-seasoning",
+  "title": "Burger Seasoning",
+  "url": "https://joyfullymad.com/burger-seasoning/",
+  "site": "Joyfully Mad",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 3 tablespoons",
+  "description": "Smoky blend of smoked paprika, garlic and onion powder, salt, pepper and a pinch of chipotle. Mix into ground beef or turkey patties, or sprinkle on roasted potato wedges.",
+  "swaps": "",
+  "watch": "Check garlic, onion and chipotle powder labels for wheat.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 6 months in an airtight container at room temperature",
+   "fridge": "",
+   "freezer": "",
+   "tips": "A mason jar or spice jar works well.",
+   "source": "recipe"
+  },
+  "img": "https://joyfullymad.com/wp-content/uploads/2025/04/Burger-Seasoning.jpg",
+  "print": "https://joyfullymad.com/wprm_print/homemade-burger-seasoning"
+ },
+ {
+  "id": "homemade-bbq-dry-rub",
+  "title": "Homemade BBQ Dry Rub",
+  "url": "https://www.nospoonnecessary.com/homemade-bbq-dry-rub/",
+  "site": "No Spoon Necessary",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 10 tablespoons",
+  "description": "Sweet-smoky rub of brown sugar, cumin, smoked paprika, chili powder, garlic, onion and cayenne. Rub on chicken drumsticks, pork chops, or sweet potato wedges before roasting or grilling.",
+  "swaps": "",
+  "watch": "Check chili powder and garlic powder labels for wheat.",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 3 months in an airtight container in a cool, dark place",
+   "fridge": "",
+   "freezer": "Not recommended",
+   "tips": "Keep it dry so the brown sugar does not clump; shake before using.",
+   "source": "recipe"
+  },
+  "img": "https://www.nospoonnecessary.com/wp-content/uploads/2020/06/Barbecue-Dry-Rub-Recipe.jpg",
+  "print": "https://www.nospoonnecessary.com/wprm_print/bbq-dry-rub"
+ },
+ {
+  "id": "pumpkin-pie-spice",
+  "title": "Pumpkin Pie Spice",
+  "url": "https://www.loveandlemons.com/pumpkin-pie-spice/",
+  "site": "Love and Lemons",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 1/4 cup",
+  "description": "Cinnamon, ginger, nutmeg, cloves and allspice mixed in minutes. Stir into oatmeal, sprinkle on roasted butternut squash, or use in allergy-free baking.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "American",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 1 year in a lidded jar at room temperature",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Loses potency over time; make small batches.",
+   "source": "recipe"
+  },
+  "img": "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2020/09/pumpkin-pie-spice.jpg",
+  "print": ""
+ },
+ {
+  "id": "garam-masala",
+  "title": "Garam Masala",
+  "url": "https://www.liveeatlearn.com/garam-masala/",
+  "site": "Live Eat Learn",
+  "category": "staples",
+  "subcategory": "Spice Mixes & Seasonings",
+  "time": "5 min",
+  "serves": "About 1/4 cup",
+  "description": "A warm blend of ground cumin, coriander, cardamom, cinnamon, black pepper, cloves and nutmeg using pantry spices. Stir into chicken curry, lentils, or roasted cauliflower.",
+  "swaps": "",
+  "watch": "",
+  "tags": [
+   "easy",
+   "pantry",
+   "quick",
+   "spice-mix",
+   "make-ahead"
+  ],
+  "difficulty": "easy",
+  "cuisine": "Indian",
+  "role": "condiment",
+  "weight": "light",
+  "includes": [],
+  "season": [
+   "all"
+  ],
+  "storage": {
+   "room": "Up to 6 months in an airtight container in a cool, dry place",
+   "fridge": "",
+   "freezer": "",
+   "tips": "Keep sealed and away from heat and moisture.",
+   "source": "general"
+  },
+  "img": "https://www.liveeatlearn.com/wp-content/uploads/2019/11/homemade-garam-masala-social.jpg",
+  "print": "https://www.liveeatlearn.com/wprm_print/homemade-garam-masala-recipe"
  }
 ];

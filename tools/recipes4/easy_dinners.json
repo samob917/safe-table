@@ -1,0 +1,967 @@
+[
+  {
+    "title": "Ground Turkey Sweet Potato Skillet",
+    "url": "https://eatthegains.com/ground-turkey-sweet-potato-skillet/",
+    "site": "Eat the Gains",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "40 min",
+    "serves": "4",
+    "description": "Ground turkey, diced sweet potatoes, onion, bell peppers and kale cooked together in one pan with chili powder, cumin and paprika. Top with avocado and salsa.",
+    "swaps": "Skip the pepper jack cheese.",
+    "watch": "Check salsa labels if using as a topping.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "meal-prep",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Weeknight Korean Ground Beef Bowls",
+    "url": "https://realsimplegood.com/korean-beef-bowl/",
+    "site": "Real Simple Good",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "20 min",
+    "serves": "6",
+    "description": "Ground beef browned until crispy with ginger, shallot, sesame oil, coconut aminos and fish sauce, spooned over rice with green onions and avocado.",
+    "swaps": "Skip the optional spicy mayo (contains egg).",
+    "watch": "If using soy sauce instead of coconut aminos, use gluten-free tamari. Check fish sauce labels (should be just fish, salt, sugar).",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "quick",
+      "kid-friendly",
+      "budget",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Korean",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Turkey Taco Skillet with Rice and Beans",
+    "url": "https://realsimplegood.com/turkey-taco-skillet/",
+    "site": "Real Simple Good",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "45 min",
+    "serves": "6",
+    "description": "A one-pan taco dinner of ground turkey, onion, bell pepper, black beans, fire-roasted tomatoes, green chiles and frozen corn simmered with rice in broth and homemade taco spices.",
+    "swaps": "Skip the shredded cheese (and sour cream topping).",
+    "watch": "Broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "frozen-veg",
+      "kid-friendly",
+      "budget",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Golden Ground Turkey and Rice Skillet",
+    "url": "https://dishingouthealth.com/ground-turkey-and-rice-skillet/",
+    "site": "Dishing Out Health",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "55 min",
+    "serves": "4",
+    "description": "Ground turkey and long-grain rice simmered in broth with onion, garlic, tomato paste, turmeric and paprika, served with a crunchy cucumber, tomato and sumac salad.",
+    "swaps": "Skip the lemony yogurt sauce.",
+    "watch": "Broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Middle Eastern",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Healthy Chicken and Broccoli Stir Fry",
+    "url": "https://thecleaneatingcouple.com/chicken-and-broccoli-stir-fry/",
+    "site": "The Clean Eating Couple",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "30 min",
+    "serves": "4",
+    "description": "Bite-size chicken breast and broccoli florets stir-fried in a quick honey, coconut aminos, sesame, ginger and lime sauce, served over rice.",
+    "swaps": "",
+    "watch": "Chicken stock may contain wheat or dairy; check the label. If subbing soy sauce for coconut aminos, use gluten-free tamari.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "quick",
+      "one-pan",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Chinese",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Chicken Fried Rice",
+    "url": "https://cupcakesandkalechips.com/chicken-fried-rice/",
+    "site": "Cupcakes & Kale Chips",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "35 min",
+    "serves": "4",
+    "description": "Brown rice stir-fried with shredded or rotisserie chicken, carrots, celery, water chestnuts and frozen peas in a savory sesame soy sauce. A great way to use leftover rice and chicken.",
+    "swaps": "Omit the eggs (the recipe notes they can be left out for egg allergy).",
+    "watch": "Use the gluten-free tamari or coconut aminos option, and use dry sherry rather than Shaoxing rice wine (often contains wheat). Chicken broth and rotisserie chicken can contain wheat or dairy; check labels.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "quick",
+      "frozen-veg",
+      "kid-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Chinese",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Sheet Pan Chicken Thighs with Squash and Green Beans",
+    "url": "https://wellfedbaker.com/sheet-pan-chicken-thighs/",
+    "site": "Well Fed Baker",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "1 hr 15 min",
+    "serves": "4",
+    "description": "Bone-in chicken thighs glazed with maple, cider vinegar and spices roast on one pan with butternut squash, shallots, garlic and frozen green beans added partway through.",
+    "swaps": "",
+    "watch": "",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "frozen-veg",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "30-Minute Salsa Chicken Sheet Pan Dinner",
+    "url": "https://allergyawesomeness.com/allergy-friendly-30-minute-salsa-chicken-sheet-pan-dinner/",
+    "site": "Allergy Awesomeness",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "30 min",
+    "serves": "4-6",
+    "description": "Thin chicken breasts, colorful bell peppers, red onion and mushrooms roasted on one pan with homemade taco seasoning and topped with salsa. Serve over brown rice with guacamole and lime.",
+    "swaps": "",
+    "watch": "Check salsa labels. Use dairy-free cheese only if it is also nut-free.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "quick",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Instant Pot Chicken Burrito Bowls",
+    "url": "https://realfoodwholelife.com/recipes/instant-pot-chicken-burrito-bowls/",
+    "site": "Real Food Whole Life",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "45 min",
+    "serves": "4",
+    "description": "Chicken breast, rice, black beans, corn and fire-roasted tomatoes cook together in one pot with cumin, chili powder and lime. Top with salsa, guacamole and cilantro.",
+    "swaps": "",
+    "watch": "Skip the optional cheese and sour cream toppings. Chicken broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "instant-pot",
+      "one-pan",
+      "frozen-veg",
+      "kid-friendly",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Deconstructed Cabbage Rolls",
+    "url": "https://thecleaneatingcouple.com/unstuffed-cabbage-rolls/",
+    "site": "The Clean Eating Couple",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "45 min",
+    "serves": "4",
+    "description": "All the flavor of cabbage rolls without the rolling: ground beef, onion, garlic, chopped green cabbage and jasmine rice simmered in tomato sauce and beef broth with Italian herbs.",
+    "swaps": "Skip the shredded mozzarella.",
+    "watch": "Beef broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "budget",
+      "meal-prep",
+      "freezer-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Sloppy Joes Baked Sweet Potatoes",
+    "url": "https://www.skinnytaste.com/sloppy-joe-baked-sweet-potatoes/",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "55 min",
+    "serves": "4",
+    "description": "Baked sweet potatoes split open and piled with a quick sloppy joe filling of lean ground beef, carrot, onion, mushrooms and bell pepper in a tangy tomato sauce.",
+    "swaps": "",
+    "watch": "Worcestershire sauce: US Lea & Perrins is gluten-free, but many brands (and UK versions) use malt vinegar; check the label. Check seasoned salt blends for wheat or dairy.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "kid-friendly",
+      "budget",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Sheet Pan Chicken Drumsticks with Zucchini and Corn",
+    "url": "https://www.skinnytaste.com/sheet-pan-chicken-drumsticks-with-zucchini-and-corn",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "52 min",
+    "serves": "4",
+    "description": "Lemon-Dijon chicken drumsticks roasted on one pan with zucchini, corn, red bell pepper and garlic, finished with fresh dill and a squeeze of lemon.",
+    "swaps": "Skip the crumbled feta.",
+    "watch": "",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "kid-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mediterranean",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Mexican Beef and Rice Skillet",
+    "url": "https://natashaskitchen.com/mexican-beef-and-rice-skillet",
+    "site": "Natasha's Kitchen",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "30 min",
+    "serves": "6",
+    "description": "A one-pan taco rice dinner: ground beef, onion, Rotel tomatoes, black beans, corn and jasmine rice simmered in chicken stock with taco seasoning. Top with avocado, salsa and cilantro.",
+    "swaps": "Skip the shredded Mexican cheese (and sour cream topping).",
+    "watch": "Taco seasoning packets and chicken stock can contain wheat or dairy; check labels or use a homemade seasoning blend.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "quick",
+      "frozen-veg",
+      "kid-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Slow Cooker Salsa Chicken with Black Beans and Corn",
+    "url": "https://www.skinnytaste.com/slow-cooker-salsa-chicken-with-black-beans-and-corn",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "6 hr (5 min prep)",
+    "serves": "4",
+    "description": "Chicken breasts, black beans and frozen corn slow-cooked in chunky salsa with cumin and garlic, then shredded. Spoon over brown rice with avocado and cilantro.",
+    "swaps": "Skip the shredded cheddar topping.",
+    "watch": "Check salsa and adobo seasoning labels.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "slow-cooker",
+      "frozen-veg",
+      "kid-friendly",
+      "budget",
+      "meal-prep",
+      "freezer-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "3-Bean Turkey Chili",
+    "url": "https://www.skinnytaste.com/crock-pot-3-bean-turkey-chili/",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "35 min (or slow cooker)",
+    "serves": "10",
+    "description": "A big-batch chili of lean ground turkey, onion, canned tomatoes, green chiles, chickpeas, black beans and small red beans with chili powder and cumin. Made on the stove, Instant Pot or slow cooker.",
+    "swaps": "",
+    "watch": "Skip the optional cheddar and sour cream toppings; top with avocado, red onion and cilantro instead.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "slow-cooker",
+      "instant-pot",
+      "budget",
+      "meal-prep",
+      "freezer-friendly",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Santa Fe Turkey Stuffed Peppers",
+    "url": "https://www.skinnytaste.com/santa-fe-turkey-stuffed-peppers/",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "1 hr 10 min",
+    "serves": "3",
+    "description": "Red bell pepper halves filled with ground turkey, black beans, frozen corn, tomato, onion, garlic and cumin, baked until tender and topped with cilantro and scallions.",
+    "swaps": "Skip the Monterey Jack cheese (and sour cream topping).",
+    "watch": "Chicken broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "frozen-veg",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Baked Chicken and Rice",
+    "url": "https://www.wellplated.com/baked-chicken-and-rice/",
+    "site": "Well Plated",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "1 hr 50 min (mostly hands-off)",
+    "serves": "6",
+    "description": "Bone-in chicken thighs seasoned with paprika, oregano and garlic bake right on top of brown rice, onion and broth in one dish, with a bag of frozen peas and carrots stirred in at the end.",
+    "swaps": "Use olive oil instead of the butter.",
+    "watch": "Chicken broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "frozen-veg",
+      "kid-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Beef and Broccoli",
+    "url": "https://www.skinnytaste.com/broccoli-beef/",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "30 min",
+    "serves": "4",
+    "description": "Thin strips of flank steak and onion seared in sesame oil, then tossed with broccoli in a simple garlic, ginger and brown sugar sauce. Serve over rice with scallions and sesame seeds.",
+    "swaps": "Use gluten-free tamari instead of soy sauce (the recipe lists it as an option).",
+    "watch": "",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "quick",
+      "one-pan",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Chinese",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Sheet Pan Chicken with Rainbow Vegetables",
+    "url": "https://www.wellplated.com/sheet-pan-chicken-rainbow-vegetables/",
+    "site": "Well Plated",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "45 min",
+    "serves": "4",
+    "description": "Bite-size chicken breast roasted on one pan with sweet potato, broccoli, red bell pepper, zucchini and yellow squash, seasoned with lemon, Italian seasoning and garlic.",
+    "swaps": "Skip the Parmesan cheese.",
+    "watch": "",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "kid-friendly",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Italian",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Sheet Pan Chicken and Veggies",
+    "url": "https://www.spendwithpennies.com/sheet-pan-chicken-and-veggies/",
+    "site": "Spend With Pennies",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "1 hr",
+    "serves": "6",
+    "description": "Bone-in chicken thighs roasted with potatoes, sweet potato or acorn squash, red onion and Brussels sprouts, all tossed in a garlic, balsamic and honey seasoning.",
+    "swaps": "",
+    "watch": "",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "kid-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Baked Chicken Thighs with Brussels Sprouts and Sweet Potato",
+    "url": "https://www.skinnytaste.com/baked-chicken-thighs-with-brussels-sprouts-and-sweet-potato/",
+    "site": "Skinnytaste",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "1 hr 10 min",
+    "serves": "4",
+    "description": "Crispy-skinned bone-in chicken thighs seasoned with garlic and rosemary bake on one pan over cubed sweet potatoes and halved Brussels sprouts. Just eight pantry ingredients.",
+    "swaps": "",
+    "watch": "",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Dairy-Free Chicken Tortilla Soup",
+    "url": "https://lifemadesimplebakes.com/chicken-tortilla-soup/",
+    "site": "Life Made Simple",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "45 min",
+    "serves": "6",
+    "description": "A hearty, brothy soup of shredded chicken, white and black beans, frozen corn and tomatoes with green chiles, warmed with chili powder and cumin and brightened with lime.",
+    "swaps": "",
+    "watch": "Chicken broth may contain wheat or dairy; check the label. Use plain corn tortilla strips and check they are wheat-free.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "frozen-veg",
+      "meal-prep",
+      "freezer-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "One Pot Chicken and Rice",
+    "url": "https://www.livinglou.com/one-pot-chicken-and-rice/",
+    "site": "Living Lou",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "45 min",
+    "serves": "4",
+    "description": "Paprika and cumin-rubbed chicken thighs seared, then simmered on the stovetop with onion, carrots, garlic, rice and broth, with frozen peas stirred in at the end.",
+    "swaps": "",
+    "watch": "Chicken broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "frozen-veg",
+      "kid-friendly",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Chicken Shawarma Sheet Pan Dinner",
+    "url": "https://realfoodwholelife.com/recipes/chicken-shawarma/",
+    "site": "Real Food Whole Life",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "40 min",
+    "serves": "6",
+    "description": "Chicken thighs, chickpeas, red onion, carrots and cauliflower tossed in a warm cumin, paprika, coriander and cinnamon spice mix and roasted on one pan. Serve over rice with tomatoes and lettuce.",
+    "swaps": "Skip the Greek yogurt sauce (drizzle with lemon and olive oil instead).",
+    "watch": "Serve over rice rather than pita (or use a certified gluten-free flatbread).",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Middle Eastern",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "30-Minute Ground Turkey Stir Fry",
+    "url": "https://eatthegains.com/ground-turkey-stir-fry",
+    "site": "Eat the Gains",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "30 min",
+    "serves": "3",
+    "description": "Ground turkey browned with garlic and ginger, then tossed with onion, carrots, green beans and bell pepper in a tangy coconut aminos, lime and honey sauce. Serve over rice.",
+    "swaps": "",
+    "watch": "Check fish sauce labels (should be just fish, salt, sugar). If subbing soy sauce for coconut aminos, use gluten-free tamari.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "quick",
+      "one-pan",
+      "budget"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Thai",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Quick Ground Beef and Potatoes",
+    "url": "https://realfoodwholelife.com/recipes/ground-beef-potatoes/",
+    "site": "Real Food Whole Life",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Ground Beef & Turkey",
+    "time": "35 min",
+    "serves": "6",
+    "description": "Lean ground beef, onion, garlic and diced Yukon gold potatoes cooked in one skillet with smoked paprika and a tangy ketchup, mustard and Worcestershire sauce. Top with green onions and pickles.",
+    "swaps": "Skip the cheddar cheese (and sour cream topping).",
+    "watch": "Worcestershire sauce: US Lea & Perrins is gluten-free, but many brands use malt vinegar; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "kid-friendly",
+      "budget",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Sheet Pan Sausage and Veggies",
+    "url": "https://www.sustainablecooks.com/sheet-pan-dinner",
+    "site": "Sustainable Cooks",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Sheet Pan & Skillet",
+    "time": "40 min",
+    "serves": "10",
+    "description": "Fully cooked chicken sausage roasted on sheet pans with fingerling potatoes, carrots, onion, garlic, beets and frozen broccoli, cauliflower and asparagus, all tossed in olive oil and Everything But the Bagel seasoning.",
+    "swaps": "",
+    "watch": "Chicken sausage can contain cheese, breadcrumbs or wheat fillers; choose one labeled gluten-free and dairy-free. Check the seasoning blend label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "sheet-pan",
+      "frozen-veg",
+      "meal-prep",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "One Pan Greek Chicken and Lemon Rice",
+    "url": "https://kalejunkie.com/one-pan-greek-chicken-and-lemon-rice/",
+    "site": "Kalejunkie",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "50 min",
+    "serves": "4",
+    "description": "Skin-on chicken pieces marinated in lemon, garlic, oregano and paprika, seared and then baked on top of basmati rice and onion simmered in chicken broth. Finished with fresh parsley.",
+    "swaps": "",
+    "watch": "Chicken broth may contain wheat or dairy; check the label.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "one-pan",
+      "kid-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mediterranean",
+    "role": "main",
+    "weight": "hearty",
+    "includes": [
+      "protein",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Chicken Fajita Bowls",
+    "url": "https://www.100daysofrealfood.com/chicken-fajita-bowls/",
+    "site": "100 Days of Real Food",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "25 min",
+    "serves": "4",
+    "description": "Chicken breasts seasoned with cumin, chili, chipotle and lime, served over a quick skillet of cauliflower rice, sliced onion and red pepper, topped with avocado, salsa and cilantro.",
+    "swaps": "",
+    "watch": "Check salsa labels.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "quick",
+      "meal-prep"
+    ],
+    "difficulty": "easy",
+    "cuisine": "Mexican",
+    "role": "main",
+    "weight": "light",
+    "includes": [
+      "protein",
+      "veg"
+    ],
+    "season": [
+      "all"
+    ]
+  },
+  {
+    "title": "Gluten and Dairy Free Chicken and Rice Soup",
+    "url": "https://allergyawesomeness.com/gluten-and-dairy-free-chicken-and-rice-soup/",
+    "site": "Allergy Awesomeness",
+    "category": "dinner",
+    "subcategory": "Easy Weeknight: Chicken",
+    "time": "50 min",
+    "serves": "7-8",
+    "description": "A cozy, top-8-free soup of chicken breast (straight from frozen works), onion, celery, carrots and rice in a garlicky herb broth with a squeeze of lemon.",
+    "swaps": "",
+    "watch": "Chicken broth base and bouillon can contain wheat or dairy; choose one labeled gluten-free and dairy-free.",
+    "tags": [
+      "easy",
+      "weeknight",
+      "grocery-basics",
+      "budget",
+      "kid-friendly",
+      "meal-prep",
+      "freezer-friendly"
+    ],
+    "difficulty": "easy",
+    "cuisine": "American",
+    "role": "main",
+    "weight": "medium",
+    "includes": [
+      "protein",
+      "veg",
+      "starch"
+    ],
+    "season": [
+      "all"
+    ]
+  }
+]

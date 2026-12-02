@@ -1,8 +1,9 @@
+import os as _os; ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))).replace(_os.sep, "/") + "/"
 import json, re, glob, sys, collections
 from urllib.parse import urlparse
 
-SRC = "/Users/samob917/safe-table/tools/recipes/*.json"
-OUT = "/Users/samob917/safe-table/data/recipes.js"
+SRC = ROOT+"tools/recipes/*.json"
+OUT = ROOT+"data/recipes.js"
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("&", "and")).strip("-")
@@ -20,8 +21,8 @@ def decoconut(text):
     return out.strip(" ;")
 
 recipes, seen, ids = [], set(), set()
-META = json.load(open("/Users/samob917/safe-table/tools/meta_existing.json")) if os.path.exists("/Users/samob917/safe-table/tools/meta_existing.json") else {}
-for f in sorted(glob.glob(SRC)) + sorted(glob.glob(SRC.replace("recipes/", "recipes2/"))) + sorted(glob.glob(SRC.replace("recipes/", "recipes3/"))):
+META = json.load(open(ROOT+"tools/meta_existing.json")) if os.path.exists(ROOT+"tools/meta_existing.json") else {}
+for f in sorted(glob.glob(SRC)) + sorted(glob.glob(SRC.replace("recipes/", "recipes2/"))) + sorted(glob.glob(SRC.replace("recipes/", "recipes3/"))) + sorted(glob.glob(SRC.replace("recipes/", "recipes4/"))):
     try:
         data = json.load(open(f))
     except Exception as e:
@@ -71,12 +72,12 @@ print("top sites", sites.most_common(12))
 hosts = collections.Counter(urlparse(r["url"]).netloc.replace("www.","") for r in recipes)
 print("hosts", len(hosts))
 
-SC = "/Users/samob917/safe-table/tools/storage_chart.json"
+SC = ROOT+"tools/storage_chart.json"
 if os.path.exists(SC):
-    open("/Users/samob917/safe-table/data/storage.js", "w").write("window.STORAGE = " + json.dumps(json.load(open(SC)), ensure_ascii=False) + ";\n")
+    open(ROOT+"data/storage.js", "w").write("window.STORAGE = " + json.dumps(json.load(open(SC)), ensure_ascii=False) + ";\n")
     print("storage chart written")
 
-RS = [p for p in ("/Users/samob917/safe-table/tools/restaurants_fast.json", "/Users/samob917/safe-table/tools/restaurants_sitdown.json", "/Users/samob917/safe-table/tools/restaurants_more.json") if os.path.exists(p)]
+RS = [p for p in (ROOT+"tools/restaurants_fast.json", ROOT+"tools/restaurants_sitdown.json", ROOT+"tools/restaurants_more.json") if os.path.exists(p)]
 if RS:
     rest, seen_names = [], set()
     for p in RS:
@@ -84,5 +85,5 @@ if RS:
             key = re.sub(r"[^a-z0-9]", "", x.get("name", "").lower().replace("the ", "", 1))
             if x.get("name") and x.get("chart_url") and key not in seen_names:
                 seen_names.add(key); rest.append(x)
-    open("/Users/samob917/safe-table/data/restaurants.js", "w").write("window.RESTAURANTS = " + json.dumps(rest, ensure_ascii=False, indent=1) + ";\n")
+    open(ROOT+"data/restaurants.js", "w").write("window.RESTAURANTS = " + json.dumps(rest, ensure_ascii=False, indent=1) + ";\n")
     print("restaurants", len(rest))

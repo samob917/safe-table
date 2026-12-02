@@ -1,10 +1,11 @@
+import os as _os; ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))).replace(_os.sep, "/") + "/"
 import ssl
 try:
     import certifi; CTX=ssl.create_default_context(cafile=certifi.where())
 except Exception:
     CTX=ssl._create_unverified_context()
 import json, re, sys, urllib.request, html, concurrent.futures as cf
-s=open('/Users/samob917/safe-table/data/recipes.js').read(); R=json.loads(s[s.index('['):s.rindex(']')+1])
+s=open(ROOT+'data/recipes.js').read(); R=json.loads(s[s.index('['):s.rindex(']')+1])
 UA={'User-Agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36','Accept':'text/html'}
 def find(o):
     if isinstance(o,dict):
@@ -27,14 +28,14 @@ def get(r):
         return r['id'],'NO_LDJSON'
     except Exception as e: return r['id'],'ERR '+str(e)[:60]
 import os
-P='/Users/samob917/safe-table/tools/ingredients_raw.json'
+P=ROOT+'tools/ingredients_raw.json'
 PREV=json.load(open(P)) if os.path.exists(P) else {}
 out=dict(PREV)
 todo=[r for r in R if r['id'] not in PREV or (isinstance(PREV[r['id']],str)) or (isinstance(PREV[r['id']],dict) and not PREV[r['id']].get('img'))]
 print('fetching',len(todo))
 with cf.ThreadPoolExecutor(12) as ex:
     for k,v in ex.map(get,todo): out[k]=v
-json.dump(out,open('/Users/samob917/safe-table/tools/ingredients_raw.json','w'),indent=1)
+json.dump(out,open(ROOT+'tools/ingredients_raw.json','w'),indent=1)
 ok=[k for k,v in out.items() if isinstance(v,list)]
 print('ok',len(ok),'of',len(R))
 for k,v in out.items():
